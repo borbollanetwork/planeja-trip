@@ -1,3 +1,5 @@
 # Estado do projeto
 
-O pacote reúne instruções em português e um template offline, sem runtime próprio. Busca atual, criação de arquivo e verificação visual dependem das capacidades do agente que executar a skill. O template é um ponto de partida sintético; não representa nenhuma viagem real. Próximo passo em mudanças futuras: rodar os casos de [teste](TESTING.md) e atualizar a documentação.
+A versão 4.1.0 empacota o protocolo ALL-IN-ONE e dois modelos HTML, Premium e Compacto. O repositório fornece a skill e os modelos. Pesquisa atual, escrita de arquivos e verificação visual dependem dos recursos do agente que executar a skill.
+
+O guia de uma viagem é gerado durante o uso. Os modelos versionados contêm marcadores para preenchimento, sem dados de viagens. Mapas oficiais incorporados precisam de conexão. A estrutura, os estilos e os scripts do guia são locais.

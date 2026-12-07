@@ -1,9 +1,13 @@
-# Travel Planning Skill
+# Planeja Trip
 
 [Português](README.md)
 
-A Portuguese-first agent skill for one or two travelers. It researches door-to-door routes, accommodation, food, activities, costs and weather. It produces a standalone HTML guide, distinguishes estimates from confirmed bookings, and does not buy, book or contact anyone by itself.
+Planeja Trip 4.1 is a Brazilian Portuguese agent skill for planning trips, day trips and holidays. It starts with a budget-first interview, researches door-to-door transport, accommodation, activities, costs and weather, and delivers a standalone HTML guide with four comparable options. Each option includes sources and budget status. When too few options are viable, the remaining tabs explain what blocked them. Travelers handle booking and payment.
 
-Clone this repository using an account with access. Copy the complete `skills/planejar-viagem` folder to your agent's skills directory (for Codex, for example, `~/.agents/skills/`). Keep `assets/roteiro.html` with `SKILL.md`.
+To install, clone this repository and copy the complete `skills/planejar-viagem` folder into your agent's skills directory. Keep `assets/` and `references/` next to `SKILL.md`. You can also give the agent the [standalone v4.1 Markdown](skills/planejar-viagem/references/Planeja_Trip_ALL_IN_ONE_v4.1_CLEAN.md) directly.
 
-See [agent instructions](AGENTS.md), [privacy](docs/PRIVACY.md), [testing](docs/TESTING.md) and [project state](docs/PROJECT_STATE.md). The repository intentionally contains no real itinerary, booking, receipt or personal data.
+See [agent instructions](AGENTS.md), [privacy](docs/PRIVACY.md), [testing](docs/TESTING.md) and [project state](docs/PROJECT_STATE.md).
+
+## Credits
+
+Thanks to [Eric Paulo](https://github.com/eep0x10) for starting the project and giving permission to build on it.

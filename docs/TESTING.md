@@ -1,7 +1,19 @@
 # Testes
 
-- Confirme a estrutura da skill e o link relativo para o template.
-- Abra o template e um guia sintético offline; teste as âncoras em telefone e desktop.
-- Com teto e só caminhada, valide um roteiro; sem teto, opções distintas; três viajantes ficam fora do escopo.
-- Simule um bilhete com taxas, uma conexão não verificada e um dia fora da janela de previsão: não infira confirmação, evite dupla contagem e separe clima histórico de previsão.
-- Assegure que placeholders saíram do guia final e não há endereço particular, token, localizador, QR ou anexo real nos arquivos versionados.
+## Pacote
+
+- Valide o frontmatter de `SKILL.md`, os links relativos e a correspondência dos arquivos em `assets/` com os Anexos A e C do ALL-IN-ONE.
+- Revise o diff para confirmar a ausência de dados pessoais, URLs privadas, credenciais, fotos de terceiros e guias preenchidos.
+
+## Guia sintético
+
+- Renderize quatro opções distintas em cada template. Confira IDs, links internos, marcadores resolvidos, seleção inicial recomendada ou primeira aba, navegação por teclado e botão de cada card.
+- Teste offline e sem JavaScript. As quatro viagens devem ficar legíveis sem scripts. Teste tema, galeria, impressão e larguras de 280, 390, 768, 1280 e 1920 px.
+- No Premium, confira persistência e limpeza local, filtro de favoritos, checklist, simulador e impressão da aba ativa. Quando disponível em ambos os provedores, teste o seletor de mapas. Offline, a legenda e as rotas documentadas devem continuar legíveis.
+
+## Comportamento da skill
+
+- Teste briefing para três viajantes, com orçamento primeiro, destino em aberto e apenas trem e caminhada. Nenhum plano B deve incluir modos excluídos.
+- Teste com e sem teto. Se só houver duas opções viáveis, o guia deve ter duas abas de roteiro e duas de diagnóstico. Nenhuma opção elegível deve produzir selo de recomendação.
+- Teste sites de reserva bloqueados, conexão condicional, bilhete com taxas e datas fora da janela de previsão. Assegure rótulos de evidência, links de busca quando aplicáveis e totais sem dupla contagem.
+- Teste entrega sem ferramenta de arquivo. O agente deve retornar HTML Compacto completo quando a plataforma permitir.

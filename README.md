@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="docs/assets/banner.svg" alt="Planejar viagem: roteiro, custos e clima" width="100%">
+<img src="docs/assets/planeja-trip-banner.webp" alt="Planeja Trip, com mochila, mapa, bússola e um trem no litoral" width="100%">
 
-# Planejar viagem
+# Planeja Trip
 
 **Do primeiro trecho ao último retorno, em um guia HTML que abre offline.**
 
@@ -10,22 +10,24 @@
 
 </div>
 
-Skill para agentes planejarem viagens, bate-voltas e feriados para uma ou duas pessoas. Ela compara ida, volta, hospedagem, deslocamentos, comida local e atrações; respeita o orçamento e os meios de transporte informados; e separa estimativa de reserva, emissão e pagamento.
+Skill em português para planejar viagens, bate-voltas e feriados. A versão 4.1 entrega um guia HTML com quatro opções comparáveis, orçamento, logística, clima diário e fontes.
 
 ## Como funciona
 
-1. Reaproveita o contexto e pergunta apenas pelos dados que faltam.
-2. Confere horários, custos e conexões em fontes para as datas informadas.
-3. Entrega um guia visual com roteiro diário, clima, roupas, cuidados e alternativas.
-4. Quando já houve compra, concilia comprovantes e recalcula o saldo sem dupla contagem.
+1. Inicia cada viagem com um briefing novo e pergunta primeiro pelo orçamento. O briefing rápido aceita todas as respostas em uma mensagem.
+2. Pesquisa horários, preços e disponibilidade para as datas e a ocupação informadas. Registra estimativas, pendências e fontes.
+3. Entrega um guia com quatro abas e recomenda uma opção quando há evidência suficiente. Se faltarem alternativas viáveis, as abas restantes trazem o diagnóstico.
+4. Quando pedida uma revisão, considera as compras comprovadas e recalcula o saldo sem dupla contagem.
 
-A skill **não compra, não reserva e não contata ninguém por conta própria**. Links e mapas externos precisam de internet; o guia e suas imagens incorporadas podem ser lidos offline.
+A skill apresenta links para consulta e contratação. O viajante decide, reserva e paga. O conteúdo do guia e as imagens incorporadas abrem offline. Mapas interativos, imagens remotas de fallback e páginas externas precisam de conexão.
 
 ## Instalação
 
-Clone este repositório a partir de uma conta com acesso. Copie a pasta inteira `skills/planejar-viagem` para o diretório de skills reconhecido pelo seu agente (no Codex, `~/.agents/skills/` é uma opção). Preserve `assets/roteiro.html` ao lado de `SKILL.md`.
+Clone este repositório e copie a pasta inteira `skills/planejar-viagem` para o diretório de skills do seu agente. No Codex, `~/.agents/skills/` é uma opção. Preserve `assets/` e `references/` ao lado de `SKILL.md`.
 
-Teste com uma viagem fictícia ou com dados não identificáveis. Exemplo: “Planeje um bate-volta para duas pessoas saindo de uma estação central, só de trem e a pé, com teto de R$ 400 para o grupo.”
+Para usar sem instalação, entregue ao agente o [Markdown autossuficiente v4.1](skills/planejar-viagem/references/Planeja_Trip_ALL_IN_ONE_v4.1_CLEAN.md). Ele inclui os templates Premium e Compacto e adapta a entrega aos recursos disponíveis.
+
+Exemplo de briefing: “Planeje um bate-volta para três pessoas, saindo de uma estação pública, só de trem e a pé, com teto de R$ 600 para o grupo.”
 
 ## Documentação
 
@@ -35,3 +37,7 @@ Teste com uma viagem fictícia ou com dados não identificáveis. Exemplo: “Pl
 - [Contribuição](CONTRIBUTING.md), [segurança](SECURITY.md) e [histórico](CHANGELOG.md)
 
 Não há serviço hospedado, integração obrigatória, credencial de instalação ou arquivos de viagens reais neste projeto.
+
+## Créditos
+
+Agradecimentos a [Eric Paulo](https://github.com/eep0x10) pela iniciativa original do projeto e por autorizar esta evolução.

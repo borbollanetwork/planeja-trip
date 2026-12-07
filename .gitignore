@@ -4,6 +4,8 @@
 /attachments/
 /downloads/
 roteiro-*.html
+planeja-trip-*.html
+!/skills/planejar-viagem/assets/roteiro-compacto.html
 *.pdf
 *.zip
 .env

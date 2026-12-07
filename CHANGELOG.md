@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.1.0
+
+- Protocolo ALL-IN-ONE autossuficiente com entrevista por etapas, orçamento primeiro e pesquisa adaptativa com estados de evidência.
+- Quatro opções comparáveis para diferentes tamanhos de grupo, com diagnósticos quando faltarem alternativas viáveis.
+- Templates Premium e Compacto com clima diário, orçamento por categoria, mapas, galerias, tema e impressão.
+
 ## 0.1.0
 
 - Empacotamento inicial do processo de planejamento, conferência pós-compra e entrega visual.

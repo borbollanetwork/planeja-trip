@@ -42,3 +42,4 @@
 
 - Teste o briefing aéreo com resposta afirmativa, negativa e em aberto sobre milhas. A consulta ao Seats.aero só deve ocorrer no caso afirmativo. Com avião excluído, pule a pergunta e a consulta.
 - Simule uma opção em milhas do Seats.aero exibida em cache. Confira se pontos e taxas aparecem separados e se a disponibilidade fica pendente até confirmação pelo programa emissor.
+- Simule cotação HotMilhas via formulário. Confira se o guia oferece o link manual e distingue valor de venda, tarifa em dinheiro e custo de emissão. Com o fluxo de milhas desativado, pule também HotMilhas.

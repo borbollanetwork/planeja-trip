@@ -96,7 +96,7 @@ Informe as lacunas reais em **Fontes e cobertura** e junto ao conteúdo afetado.
 
 **Perguntas condicionais** (só quando mudam uma decisão concreta): interesses do destino em aberto; voos (aeroportos, bagagem, escalas; não pergunte sobre voo se avião foi excluído); carro (próprio ou alugado, pedágio, estacionamento); hospedagem (tipo, cama, privacidade, café, cancelamento; nunca presuma); ritmo do roteiro; alimentação e restrições; documentação internacional (sem pedir números); acessibilidade, pets e necessidades específicas.
 
-**Milhas para voos:** se o viajante aceitar avião e ainda não tiver informado sua preferência, pergunte «Você tem pontos ou milhas e quer usá-los nesta viagem?». Ofereça «Sim», «Não» e «Ainda não sei», além da opção de resposta manual. Se confirmar, pergunte o programa e o saldo aproximado apenas se ajudarem na busca. Consulte o Seats.aero apenas com confirmação de que o viajante dispõe de pontos ou milhas e quer usá-los. Se a resposta for negativa, em aberto ou se avião tiver sido excluído, pule o Seats.aero.
+**Milhas para voos:** se o viajante aceitar avião e ainda não tiver informado sua preferência, pergunte «Você tem pontos ou milhas e quer usá-los nesta viagem?». Ofereça «Sim», «Não» e «Ainda não sei», além da opção de resposta manual. Se confirmar, pergunte o programa e o saldo aproximado apenas se ajudarem na busca. Consulte o Seats.aero apenas com confirmação de que o viajante dispõe de pontos ou milhas e quer usá-los. Se a resposta for negativa, em aberto ou se avião tiver sido excluído, pule Seats.aero e HotMilhas.
 
 **Primeira mensagem sugerida:** "Etapa: Orçamento. Qual é o orçamento máximo para essa viagem? 1) Tenho um valor 2) Tenho uma faixa 3) Ainda não defini 4) ✍️ Responder manualmente / adicionar instruções. Se preferir, mande tudo de uma vez: orçamento, pessoas, origem, destino, datas e preferências."
 
@@ -116,6 +116,7 @@ Converta o briefing em critérios obrigatórios, preferências flexíveis e perg
 
 ### 5.3. Validação cruzada
 - Para emissões em pontos ou milhas encontradas no Seats.aero, registre programa emissor, companhia operadora, cabine, datas, quantidade de assentos, pontos e taxas em dinheiro separadamente, por pessoa e por grupo quando verificados. Confirme a disponibilidade e o custo no programa emissor antes de classificar a opção como disponível. Se só houver resultado em cache ou a confirmação estiver bloqueada, rotule como oportunidade pendente. A ausência de resultados no Seats.aero não comprova que a emissão esteja indisponível.
+- No fluxo de milhas, consulte [HotMilhas](https://hotmilhas.com.br/) como referência do valor de **venda** das milhas do viajante. Se houver cotação pública ou fornecida pelo viajante, informe o programa, o volume, o valor, o prazo e a data, quando disponíveis. Mantenha essa referência separada da tarifa em dinheiro e do custo de emissão em pontos e taxas. Quando o site exigir dados pessoais ou envio de formulário, ofereça o link para cotação manual e indique a referência como pendente.
 - Confirme fatos críticos em duas fontes independentes quando possível, priorizando a fonte primária.
 - Passagens: aeroportos, horários, bagagem, conexões, taxas, operador e total do grupo.
 - Hospedagem: datas exatas, ocupação, cama, café, impostos, limpeza, cancelamento e total da estadia. Diária genérica não é cotação.
@@ -139,6 +140,7 @@ Monte com os dados reais do briefing, codificando parâmetros (`encodeURICompone
 | KAYAK | `https://www.kayak.com.br/flights/ORIG-DEST/AAAA-MM-DD/AAAA-MM-DD` |
 | Skyscanner | `https://www.skyscanner.com.br/transporte/passagens-aereas/orig/dest/AAMMDD/AAMMDD/` |
 | Seats.aero (pontos e milhas) | `https://seats.aero/` (somente se o viajante confirmou que tem e quer usar milhas. Informe rota, data, cabine e programa no site) |
+| HotMilhas (valor de venda) | `https://hotmilhas.com.br/` (somente no fluxo de milhas. Se a cotação exigir dados pessoais ou formulário, envie o link para consulta manual) |
 | Decolar / Trivago | página inicial (`https://www.decolar.com/`, `https://www.trivago.com.br/`) com instrução de busca; não adivinhe parâmetros |
 | Google Maps rota | `https://www.google.com/maps/dir/?api=1&origin=...&destination=...&travelmode=driving|walking|transit` |
 

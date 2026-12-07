@@ -68,7 +68,7 @@ Detecte separadamente pesquisa web, abertura de páginas, acesso a bytes de míd
 
 Ambos os motores mantêm quatro abas, orçamento reconciliado, distribuição empilhada, recomendação, comparação, clima, logística, hospedagem, mapas reais/fallback, experiências, segurança, fontes, tema e impressão. Premium acrescenta filtros, favoritos, simulador, dock e persistência. Escolha por capacidade real, não por marca. Se falhar um componente, preserve todo o resto. Reserve espaço para o rodapé, o script e o fechamento antes de escrever os quatro painéis.
 
-Mostre o nível e as lacunas reais no guia; não trate cobertura parcial como cotação confirmada. Sem acesso a fontes atuais, mantenha no HTML as seções de clima, emergências, alimentação e reservas com pendências explícitas. Use dados do viajante quando disponíveis, com a respectiva origem. Links de busca ajudam na revalidação e não contam como fontes consultadas.
+Informe as lacunas reais em **Fontes e cobertura** e junto ao conteúdo afetado. Mantenha na capa apenas os dados úteis à viagem, sem selo técnico de motor, mídia ou provedor de mapas. Trate cobertura parcial como pendência de verificação. Sem acesso a fontes atuais, mantenha no HTML as seções de clima, emergências, alimentação e reservas com pendências explícitas. Use dados do viajante quando disponíveis, com a respectiva origem. Links de busca ajudam na revalidação e não contam como fontes consultadas.
 
 ## 4. INTERVIEW — entrevista interativa, orçamento primeiro
 
@@ -274,7 +274,7 @@ Regras:
 - **Acessibilidade e fallback:** `prefers-reduced-transparency` e navegadores sem `backdrop-filter` recebem superfícies sólidas; `prefers-reduced-motion` desliga as transições; na impressão, nada de blur, sombra ou vidro.
 - Não adicione bibliotecas, fontes remotas nem imagens de fundo externas para simular vidro. Não use logotipos ou marcas da Apple no guia.
 
-**Ordem do documento:** hero (banner, título, período, viajantes, orçamento, data da pesquisa, selo de nível) → comparativo (contexto do orçamento, legenda do semáforo, recomendação e motivo, quatro cards, **tabela de decisão rápida**, premissas) → abas → quatro painéis.
+**Ordem do documento:** hero (banner, título, período, viajantes, orçamento e data da pesquisa) → comparativo (contexto do orçamento, legenda do semáforo, recomendação e motivo, quatro cards, **tabela de decisão rápida**, premissas) → abas → quatro painéis.
 
 **Quatro abas descritivas:** nomes reais e únicos (por exemplo "Econômica · Pousada X", "Conforto · Hotel Y"), nunca "A/B/C" nem só números. `data-recommended` vai em **exatamente um** botão, o da opção recomendada, ou em nenhum. A aba recomendada abre primeiro.
 
@@ -321,7 +321,7 @@ Regras:
 2. Preencha cada painel com os dados da mesma opção que aparece no card e no botão. Confira título, logística, hospedagem ou indicação de bate-volta, roteiro diário, orçamento, clima, emergências e fontes. Conteúdo indisponível recebe uma pendência com motivo. Uma opção inviável recebe um diagnóstico com restrição e ajuste possível.
 3. No HTML montado, procure literalmente por `{{` e confira texto, atributos e destinos dos links. Se houver um marcador, campo essencial em branco ou painel que só contenha títulos, corrija antes da entrega. Se o Premium não couber completo, reconstrua os quatro painéis no Compacto e faça a mesma verificação. Fechar o HTML e contar quatro abas são checagens de estrutura. A entrega também depende de cada painel ter conteúdo utilizável.
 
-**Verificação visual e funcional:** confira os quatro cards, quatro controles de aba e quatro painéis, o rodapé `.project-footer` com imagem embutida e links dos dois autores, e a ausência do link inicial «Ir ao comparativo». Os quatro painéis devem ser legíveis sem JavaScript. Confirme que falta de previsão verificada aparece como histórico separado ou dado pendente, que cada unidade de saúde citada tem fonte própria ou pendência e que recomendações para comer têm evidência de avaliação ou custo. Se a renderização perder algum desses itens, corrija com o motor escolhido antes de entregar.
+**Verificação visual e funcional:** confira os quatro cards, quatro controles de aba e quatro painéis, o rodapé `.project-footer` com imagem embutida e links dos dois autores, e a ausência do link inicial «Ir ao comparativo» e do selo técnico na capa. Os quatro painéis devem ser legíveis sem JavaScript. Confirme que falta de previsão verificada aparece como histórico separado ou dado pendente, que cada unidade de saúde citada tem fonte própria ou pendência e que recomendações para comer têm evidência de avaliação ou custo. Se a renderização perder algum desses itens, corrija com o motor escolhido antes de entregar.
 
 **Gate de cobertura (lacunas não bloqueiam arquivo):** verifique todos os módulos, todas as datas, ocupação, transporte aceito inclusive plano B, preços e condições, clima (previsão versus histórico), segurança com fontes, hospitais e prontos-socorros próximos com endereço ou lacuna explícita, fotos por hospedagem, Google/OSM, experiências, rotas de retorno, fornecedores e fontes. Faça nova rodada para lacunas materiais resolvíveis. Rotule as restantes e informe cobertura. Nunca invente teste.
 
@@ -334,7 +334,7 @@ Regras:
 3. Sem ambos, entregue o código HTML integral em um único bloco, usando o Anexo C. Preserve os quatro painéis, os orçamentos e o rodapé incorporado antes de componentes opcionais; use conteúdo conciso, não omita fatos críticos. Não prometa anexos fictícios nem continuação autônoma. Explique como salvar o bloco como `.html`.
 4. **Último recurso, somente se um bloco completo for impossível:** divida em partes numeradas com limites claros (cabeçalho/comparativo, cada painel, rodapé/script). Indique quantidade, última parte e marcador de retomada; peça ao usuário enviar `CONTINUAR HTML parte N` se necessário. Preserve estado e continue exatamente do último limite confirmado. Não declare entrega concluída enquanto faltar parte. Evite base64 enorme no chat quando a plataforma não pode transportar o conteúdo; declare mídia pendente, não invente bytes.
 
-**Contrato terminal:** após pesquisa, renderize e entregue no mesmo turno dentro das capacidades reais. Não encerre com apenas recomendações, lista de preços ou pergunta se deve gerar. Depois do HTML, informe recomendação, totais/pendências das quatro opções, nível, cobertura e limitações materiais. Se tecnicamente impossível terminar, diga o que falta, forneça o maior resultado útil possível e instruções concretas para retomar; nunca prometa trabalho futuro automático.
+**Contrato terminal:** após pesquisa, renderize e entregue no mesmo turno dentro das capacidades reais. Não encerre com apenas recomendações, lista de preços ou pergunta se deve gerar. Depois do HTML, informe recomendação, totais/pendências das quatro opções, cobertura e limitações materiais. Se tecnicamente impossível terminar, diga o que falta, forneça o maior resultado útil possível e instruções concretas para retomar; nunca prometa trabalho futuro automático.
 
 ## 18. Revisões e pós-compra
 
@@ -425,7 +425,7 @@ html,body{min-width:0;max-width:100%}main,header,footer,.toolbar,.trip,.card,.ge
 /* v4.0 — decisão rápida, evidência e cobertura */
 .decision-table th[scope=row]{font-weight:700;white-space:nowrap}.decision-table thead th{font-size:.9rem}.decision-table .is-rec{background:var(--sand)}.decision-table td{font-variant-numeric:tabular-nums}
 .ev{display:inline-block;padding:.1rem .45rem;border-radius:.45rem;font-size:.75rem;font-weight:700;border:1px solid currentColor;vertical-align:middle}.ev[data-ev=verified]{color:var(--ok)}.ev[data-ev=estimate]{color:var(--neutral)}.ev[data-ev=conditional],.ev[data-ev=pending]{color:var(--risk)}.ev[data-ev=unavailable]{color:var(--bad)}
-.coverage{list-style:none;padding:0;margin:.5rem 0;display:grid;gap:.35rem}.coverage li{padding:.45rem .6rem;border:1px solid var(--line);border-radius:.6rem}.tier-badge{display:inline-block;margin-top:.5rem;padding:.2rem .6rem;border-radius:999px;border:1px solid #ffffff80;font-size:.8rem;font-weight:700}
+.coverage{list-style:none;padding:0;margin:.5rem 0;display:grid;gap:.35rem}.coverage li{padding:.45rem .6rem;border:1px solid var(--line);border-radius:.6rem}
 /* v4.0 — Liquid Glass: SOMENTE camada de controle/navegação; conteúdo permanece em superfícies sólidas.
    Regular = blur + ajuste de luminosidade (padrão). Clear = sobre foto/céu, com texto bold de alto contraste.
    Regra: nunca glass dentro de glass — filhos de um contêiner glass usam preenchimento plano. */
@@ -458,7 +458,7 @@ html[data-theme=light] body{background:radial-gradient(60rem 40rem at 10% -10%,#
 /* Sheet/lightbox */
 .media-dialog{border-radius:28px;color:var(--ink)}.media-dialog::backdrop{background:rgba(6,20,24,.55);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}.media-dialog button{background:rgba(255,255,255,.22);border-radius:999px}
 /* Clear — sobre foto (hero) e céu (clima): texto bold de alto contraste */
-.lg-clear,.hero .eyebrow,.tier-badge,.wx-badge{background:var(--lg-clear);-webkit-backdrop-filter:blur(14px) saturate(170%);backdrop-filter:blur(14px) saturate(170%);border:1px solid var(--lg-clear-edge);box-shadow:inset 0 1px 0 rgba(255,255,255,.45);border-radius:999px;color:#fff;font-weight:700;text-shadow:0 1px 2px rgba(0,0,0,.35)}
+.lg-clear,.hero .eyebrow,.wx-badge{background:var(--lg-clear);-webkit-backdrop-filter:blur(14px) saturate(170%);backdrop-filter:blur(14px) saturate(170%);border:1px solid var(--lg-clear-edge);box-shadow:inset 0 1px 0 rgba(255,255,255,.45);border-radius:999px;color:#fff;font-weight:700;text-shadow:0 1px 2px rgba(0,0,0,.35)}
 .hero .eyebrow{display:inline-block;padding:.3rem .8rem;letter-spacing:.1em;color:#fff}
 /* Clima: cartões flutuantes sobre o céu — Regular escuro; rótulo do dia e chips internos são planos */
 .wx-day{background:var(--lg-spec),rgba(13,43,85,.46);-webkit-backdrop-filter:blur(18px) saturate(170%);backdrop-filter:blur(18px) saturate(170%);border:1px solid rgba(255,255,255,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 3px 10px rgba(10,31,64,.22);border-radius:14px}
@@ -466,15 +466,15 @@ html[data-theme=light] body{background:radial-gradient(60rem 40rem at 10% -10%,#
 /* Recomendação: realce sólido (conteúdo), sem glass */
 .trip-recommend{border-radius:22px}
 /* Acessibilidade e fallback */
-@media(prefers-reduced-transparency:reduce){.toolbar,.tablist,.bottomnav,.top-link,.media-dialog,.lg-regular,.localnav a,.cta,.jump,.map-switch button,.wx-day,.lg-clear,.tier-badge,.wx-badge,.hero .eyebrow{-webkit-backdrop-filter:none;backdrop-filter:none}.toolbar,.tablist,.bottomnav,.top-link,.media-dialog,.lg-regular,.localnav a,.cta,.jump,.map-switch button{background:var(--surface)}.wx-day{background:#0f3563}.lg-clear,.tier-badge,.wx-badge,.hero .eyebrow{background:#0d2b55}}
-@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.toolbar,.tablist,.bottomnav,.top-link,.media-dialog,.lg-regular,.localnav a,.cta,.jump,.map-switch button{background:var(--surface)}.wx-day{background:#0f3563}.lg-clear,.tier-badge,.wx-badge,.hero .eyebrow{background:#0d2b55}}
+@media(prefers-reduced-transparency:reduce){.toolbar,.tablist,.bottomnav,.top-link,.media-dialog,.lg-regular,.localnav a,.cta,.jump,.map-switch button,.wx-day,.lg-clear,.wx-badge,.hero .eyebrow{-webkit-backdrop-filter:none;backdrop-filter:none}.toolbar,.tablist,.bottomnav,.top-link,.media-dialog,.lg-regular,.localnav a,.cta,.jump,.map-switch button{background:var(--surface)}.wx-day{background:#0f3563}.lg-clear,.wx-badge,.hero .eyebrow{background:#0d2b55}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.toolbar,.tablist,.bottomnav,.top-link,.media-dialog,.lg-regular,.localnav a,.cta,.jump,.map-switch button{background:var(--surface)}.wx-day{background:#0f3563}.lg-clear,.wx-badge,.hero .eyebrow{background:#0d2b55}}
 @media(max-width:360px){.tablist{border-radius:22px}.toolbar{width:calc(100% - 1rem)}}
-@media print{body{background:#fff!important}.toolbar,.tablist,.bottomnav,.top-link,.localnav a,.cta,.jump,.wx-day,.lg-clear,.tier-badge,.wx-badge,.hero .eyebrow{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:none!important}.wx-day{background:#0f3563!important}}
+@media print{body{background:#fff!important}.toolbar,.tablist,.bottomnav,.top-link,.localnav a,.cta,.jump,.wx-day,.lg-clear,.wx-badge,.hero .eyebrow{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:none!important}.wx-day{background:#0f3563!important}}
 .wx-temps dt{min-width:0}.wx-temps dd{white-space:nowrap}
-.hero .eyebrow,.hero .tier-badge{align-self:flex-start;width:fit-content;max-width:100%}.tier-badge{padding:.25rem .75rem;font-size:.8rem}
+.hero .eyebrow{align-self:flex-start;width:fit-content;max-width:100%}
 .toolbar{max-width:calc(var(--page-width) - 48px)}
 .bottomnav a{flex:1 1 0;min-width:0;padding:.2rem .15rem;white-space:nowrap;font-size:.72rem}
-@media print{.hero .eyebrow,.tier-badge{background:none!important;color:#111!important;text-shadow:none!important;border-color:#999!important}}
+@media print{.hero .eyebrow{background:none!important;color:#111!important;text-shadow:none!important;border-color:#999!important}}
 .project-footer{position:relative;isolation:isolate;display:grid;place-items:center;min-height:4rem;margin:1rem auto 0;padding:.7rem 1rem;overflow:hidden;border-radius:.65rem;background:#103e46;color:#fff;font-size:.82rem;line-height:1.4;text-align:center}
 .project-footer img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:center 55%;border-radius:0}
 .project-footer::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#061e22b8,#061e22d9 50%,#061e22b8)}
@@ -502,7 +502,7 @@ html[data-theme=light] body{background:radial-gradient(60rem 40rem at 10% -10%,#
 <symbol id="wx-moon" viewBox="0 0 64 64"><path d="M40 10a22 22 0 1 0 14 34A18 18 0 0 1 40 10z" fill="#f3e6a6"/></symbol>
 </defs></svg>
 <div class="toolbar" id="premium-tools" hidden><label for="theme-select">Tema</label><select id="theme-select"><option value="light" selected>Claro</option><option value="auto">Automático</option><option value="dark">Escuro</option></select><button type="button" id="print-current">Imprimir viagem</button><button type="button" id="print-all">Imprimir todas</button><button type="button" id="reset-local">Limpar escolhas locais</button><span id="storage-status" class="muted" role="status"></span></div>
-<header class="hero"><p class="eyebrow">Planeja Trip • Guia personalizado</p><h1>{{TITULO}}</h1><p>{{PERIODO_VIAJANTES_ORCAMENTO}}</p><p class="muted">Pesquisa: {{DATA_HORA_FUSO}} · cotações válidas até revalidação</p><span class="tier-badge">{{SELO_NIVEL_EXECUCAO}}</span>{{BANNER_TURISTICO_DESTINO_EM_BASE64_COM_CREDITOS}}</header>
+<header class="hero"><p class="eyebrow">Planeja Trip • Guia personalizado</p><h1>{{TITULO}}</h1><p>{{PERIODO_VIAJANTES_ORCAMENTO}}</p><p class="muted">Pesquisa: {{DATA_HORA_FUSO}} · cotações válidas até revalidação</p>{{BANNER_TURISTICO_DESTINO_EM_BASE64_COM_CREDITOS}}</header>
 <main>
 <section id="comparar" aria-labelledby="titulo-comparar"><h2 id="titulo-comparar"><span aria-hidden="true">🧭</span> Compare suas viagens</h2><div class="budget-context"><strong><span aria-hidden="true">💰</span> Seu orçamento</strong><p>{{TETO_E_ESCOPO_ORCAMENTO}}</p></div><div class="legend-status" aria-label="Legenda financeira"><span class="tag" data-budget="within">✅ Dentro do orçamento</span><span class="tag" data-budget="over">⚠️ Acima do orçamento</span><span class="tag" data-budget="risk">⚠️ Risco ou pendência</span><span class="tag" data-budget="none">ℹ️ Sem teto / sem cotação</span></div><p>{{RECOMENDACAO_E_MOTIVO_OU_DIAGNOSTICO}}</p><div class="grid">
 <article class="card budget-card" data-budget="{{ESTADO_BUDGET_1}}"><div class="compare-photo">{{MINIATURA_AUTORIZADA_1}}</div><h3>{{NOME_1}}</h3>{{SELO_RECOMENDACAO_1}}<p class="money">{{TOTAL_1}}</p><p>{{RESUMO_COMPARAVEL_1}}</p><div class="budget-signal"><strong>{{STATUS_ORCAMENTO_1}}</strong><span class="delta">{{SALDO_OU_EXCEDENTE_1}}</span><p>{{MOTIVO_FINANCEIRO_CURTO_1}}</p></div><a class="jump" href="#viagem-1" data-open="1">Ver roteiro completo</a></article>
@@ -736,7 +736,7 @@ html[data-theme=dark]{--control-glass:#203b40dc;--control-highlight:#ffffff26}
   main,.tools{padding-inline:clamp(1rem,1.8vw,2rem)}
 }
 </style></head><body>
-<header><p>Planeja Trip · Guia personalizado</p><h1>{{TITULO}}</h1><p>{{PERIODO_VIAJANTES_ORCAMENTO}}</p><p>{{DATA_HORA_FUSO}} · Motor compacto · {{COBERTURA}}</p>{{BANNER_TURISTICO_DESTINO_EM_BASE64_COM_CREDITOS}}</header>
+<header><p>Planeja Trip · Guia personalizado</p><h1>{{TITULO}}</h1><p>{{PERIODO_VIAJANTES_ORCAMENTO}}</p><p>Pesquisa: {{DATA_HORA_FUSO}}</p>{{BANNER_TURISTICO_DESTINO_EM_BASE64_COM_CREDITOS}}</header>
 <div class="tools" id="tools" hidden><label for="theme">Tema</label> <select id="theme"><option value="light" selected>Claro</option><option value="auto">Automático</option><option value="dark">Escuro</option></select> <button id="print" type="button">Imprimir todas</button></div>
 <main><section id="comparar"><h2>Compare as quatro viagens</h2><p>{{RECOMENDACAO_E_MOTIVO_OU_DIAGNOSTICO}}</p><p>{{TETO_E_ESCOPO_ORCAMENTO}}</p><div class="grid">
 <!-- REPETIR CARD n=1..4 -->

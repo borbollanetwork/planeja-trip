@@ -1,5 +1,10 @@
 # Changelog
 
+## Em desenvolvimento
+
+- Endereço, distância por rota e tempo estimado entre a hospedagem e cada serviço de saúde ou comércio essencial no guia.
+- Painel de clima alinhado à largura interna do card em telas de desktop.
+
 ## 4.1.0
 
 - Protocolo ALL-IN-ONE autossuficiente com entrevista por etapas, orçamento primeiro e pesquisa adaptativa com estados de evidência.

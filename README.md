@@ -17,6 +17,8 @@ Skill em português para planejar viagens, bate-voltas e feriados. A versão 4.1
 3. Entrega um guia com quatro abas e recomenda uma opção quando há evidência suficiente. Se faltarem alternativas viáveis, as abas restantes trazem o diagnóstico.
 4. Quando pedida uma revisão, considera as compras comprovadas e recalcula o saldo sem dupla contagem.
 
+Em cada roteiro, o guia lista serviços de saúde e comércio essencial com endereço, distância por rota e tempo estimado desde a hospedagem ou base de referência, conforme os dados disponíveis. O painel de clima fica centralizado no celular e acompanha a largura interna do card no desktop.
+
 A skill apresenta links para consulta e contratação. O viajante decide, reserva e paga. O conteúdo do guia e as imagens incorporadas abrem offline. Mapas interativos, imagens remotas de fallback e páginas externas precisam de conexão.
 
 ## Instalação

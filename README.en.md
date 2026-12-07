@@ -4,6 +4,8 @@
 
 Planeja Trip 4.1 is a Brazilian Portuguese agent skill for planning trips, day trips and holidays. It starts with a budget-first interview, researches door-to-door transport, accommodation, activities, costs and weather, and delivers a standalone HTML guide with four comparable options. Each option includes sources and budget status. When too few options are viable, the remaining tabs explain what blocked them. Travelers handle booking and payment.
 
+Each itinerary lists healthcare services and essential shops with addresses, route distances, and estimated travel times from the accommodation or reference point when available. The weather panel is centered on phones and fits within its card on desktop.
+
 To install, clone this repository and copy the complete `skills/planejar-viagem` folder into your agent's skills directory. Keep `assets/` and `references/` next to `SKILL.md`. You can also give the agent [TripMobile.md](Mobile/TripMobile.md), the standalone v4.1 Markdown, directly.
 
 ## Plan on your phone

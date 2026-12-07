@@ -27,6 +27,77 @@ html[data-theme=dark]{--control-glass:#203b40dc;--control-highlight:#ffffff26}
   header,.tools,.project-footer{width:100%;margin-inline:0;border-radius:0}
   main,.tools{padding-inline:clamp(1rem,1.8vw,2rem)}
 }
+.tabs{display:grid}
+:is(#opcoes,#tabs) {
+  width: min(100%, 54rem);
+  margin-inline: auto;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 4px;
+  padding: 4px;
+  border-radius: 17px;
+  box-shadow: 0 5px 20px rgb(13 38 40 / .13);
+}
+:is(#opcoes,#tabs) button {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  justify-content: center;
+  position: relative;
+  min-height: 44px;
+  min-width: 0;
+  padding: .35rem .45rem;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  color: var(--ink);
+  background: transparent;
+  outline-offset: 1px;
+  box-shadow: none;
+  text-align: center;
+  font-size: .79rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+:is(#opcoes,#tabs) button::before {
+  content: "";
+  flex: 0 0 6px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--status);
+  box-shadow: none;
+}
+:is(#opcoes,#tabs) button[aria-selected=true] {
+  color: var(--brand);
+  background: var(--surface);
+  border-color: var(--line);
+  box-shadow: 0 1px 4px rgb(13 38 40 / .1);
+  font-weight: 730;
+}
+:is(#opcoes,#tabs) button:hover { border-color: var(--line); }
+:is(#opcoes,#tabs) button:focus-visible { outline: 2px solid var(--focus); }
+:is(#opcoes,#tabs) .tab-name { min-width: 0; overflow-wrap: anywhere; }
+:is(#opcoes,#tabs) .tab-mark { display:none; margin-inline-end: .27rem; color: var(--risk); }
+:is(#opcoes,#tabs) .tab-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  border: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+:is(#opcoes,#tabs) .tab-recommendation { display:none; }
+:is(#opcoes,#tabs) button[data-recommended] :is(.tab-mark,.tab-recommendation) { display:inline; }
+:is(#opcoes,#tabs) .tab-copy { display:grid;gap:.24rem;min-width:0; }
+:is(#opcoes,#tabs) .tab-price { color:var(--muted);font-size:.69rem;font-weight:550;font-variant-numeric:tabular-nums;white-space:nowrap; }
+:is(#opcoes,#tabs) button[aria-selected=true] .tab-price { color:var(--brand); }
+:is(#opcoes,#tabs) button { min-height:48px; }
+@media (max-width:560px) { :is(#opcoes,#tabs) { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media print { :is(#opcoes,#tabs) { display:none!important; } }
+.wx-rain{margin:.45rem 0 0;color:inherit;font-size:.83rem;line-height:1.35}
+.wx-rain strong{font-weight:750}
 </style></head><body>
 <header><p>Planeja Trip · Guia personalizado</p><h1>{{TITULO}}</h1><p>{{PERIODO_VIAJANTES_ORCAMENTO}}</p><p>Pesquisa: {{DATA_HORA_FUSO}}</p>{{BANNER_TURISTICO_DESTINO_EM_BASE64_COM_CREDITOS}}</header>
 <div class="tools" id="tools" hidden><label for="theme">Tema</label> <select id="theme"><option value="light" selected>Claro</option><option value="auto">Automático</option><option value="dark">Escuro</option></select> <button id="print" type="button">Imprimir todas</button></div>
@@ -34,7 +105,7 @@ html[data-theme=dark]{--control-glass:#203b40dc;--control-highlight:#ffffff26}
 <!-- REPETIR CARD n=1..4 -->
 <article class="card budget-card" data-budget="{{ESTADO_BUDGET_n}}">{{MINIATURA_AUTORIZADA_n}}<h3>{{NOME_n}}</h3>{{SELO_RECOMENDACAO_n}}<p class="money">{{TOTAL_n}}</p><p>{{RESUMO_COMPARAVEL_n}}</p><p class="budget-signal">{{STATUS_ORCAMENTO_n}} · {{SALDO_OU_EXCEDENTE_n}}</p><a href="#viagem-{{n}}" data-open="{{n}}">Ver roteiro completo</a></article>
 </div><div class="table-wrap" tabindex="0" aria-label="Comparação de viagens">{{TABELA_DECISAO_RAPIDA}}</div></section>
-<nav id="tabs" class="tabs" aria-label="Opções de viagem" hidden><!-- REPETIR BOTÃO n=1..4 --><button type="button" id="tab-{{n}}" data-trip="{{n}}" data-budget="{{ESTADO_BUDGET_n}}" aria-controls="viagem-{{n}}">{{NOME_n}} · {{STATUS_ORCAMENTO_n}}</button></nav>
+<nav id="tabs" class="tabs" aria-label="Opções de viagem" hidden><!-- REPETIR BOTÃO n=1..4 --><button type="button" id="tab-{{n}}" data-trip="{{n}}" data-budget="{{ESTADO_BUDGET_n}}" aria-controls="viagem-{{n}}"><span class="tab-copy"><span class="tab-name"><span class="tab-mark" aria-hidden="true">★</span>{{NOME_n}}</span><span class="tab-price">{{TOTAL_n}}</span></span><small class="tab-status"><span class="tab-recommendation">Recomendado · </span>{{STATUS_ORCAMENTO_n}} · {{SALDO_OU_EXCEDENTE_n}}</small></button></nav>
 <noscript><p>Todos os roteiros estão disponíveis em sequência.</p></noscript>
 <!-- REPETIR PAINEL n=1..4 -->
 <article class="trip" id="viagem-{{n}}" aria-labelledby="titulo-{{n}}"><h2 id="titulo-{{n}}">{{NOME_n}}</h2>{{FAIXA_RECOMENDACAO_DETALHADA_n}}<p>{{RESUMO_PRINCIPAIS_VANTAGENS_LIMITACOES_n}}</p><nav aria-label="Seções desta viagem"><a href="#v{{n}}-hotel">Estadia</a><a href="#v{{n}}-budget">Custos</a><a href="#v{{n}}-mapa">Mapa</a><a href="#v{{n}}-dias">Roteiro</a><a href="#v{{n}}-clima">Clima</a><a href="#v{{n}}-seg">Segurança</a></nav>

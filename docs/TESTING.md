@@ -12,7 +12,8 @@
 - Teste offline e sem JavaScript. As quatro viagens devem ficar legíveis sem scripts. Teste tema, galeria, impressão e larguras de 280, 390, 768, 1280 e 1920 px.
 - Confira se capa, área principal, barra de controles e rodapé ocupam a largura do desktop a partir de 900 px. Verifique o vidro nos menus e a alternativa sólida na impressão e com transparência reduzida.
 - Com o sistema em tema escuro, abra os dois guias sem preferências salvas e confirme o tema Claro, inclusive sem JavaScript. Teste Escuro e Automático e confirme que limpar escolhas no Premium volta ao Claro.
-- Confira se o painel de clima usa cartões diários compactos e mantém os alertas legíveis no celular e na impressão.
+- Confira os totais abaixo dos nomes nas abas e os ícones com rótulos no menu flutuante do Premium. Teste seleção por teclado e encaixe em tela estreita.
+- Valide o painel de clima em previsão, histórico e sem dados. Na previsão, mostre chance publicada e fonte. No histórico, mostre frequência e amostra dos anos consultados, sem apresentar porcentagens como previsão diária.
 - Em ambos os templates, confira se o banner cobre todo o rodapé e se os créditos sobrepostos ficam legíveis offline, sem JavaScript e na impressão. Em tela estreita, o texto deve quebrar sem rolagem lateral. Confira a abertura do guia sem o link «Ir ao comparativo».
 - No Premium, confira persistência e limpeza local, filtro de favoritos, checklist, simulador e impressão da aba ativa. Quando disponível em ambos os provedores, teste o seletor de mapas. Offline, a legenda e as rotas documentadas devem continuar legíveis.
 

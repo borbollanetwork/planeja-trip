@@ -25,7 +25,7 @@ A skill apresenta links para consulta e contratação. O viajante decide, reserv
 
 Clone este repositório e copie a pasta inteira `skills/planejar-viagem` para o diretório de skills do seu agente. No Codex, `~/.agents/skills/` é uma opção. Preserve `assets/` e `references/` ao lado de `SKILL.md`.
 
-Para usar sem instalação, entregue ao agente o [Markdown autossuficiente v4.1](skills/planejar-viagem/references/Planeja_Trip_ALL_IN_ONE_v4.1_CLEAN.md). Ele inclui os templates Premium e Compacto e adapta a entrega aos recursos disponíveis.
+Para usar sem instalação, entregue ao agente o [Markdown autossuficiente v4.1](Mobile/all-in-one.md). Ele inclui os templates Premium e Compacto e adapta a entrega aos recursos disponíveis.
 
 Exemplo de briefing: “Planeje um bate-volta para três pessoas, saindo de uma estação pública, só de trem e a pé, com teto de R$ 600 para o grupo.”
 

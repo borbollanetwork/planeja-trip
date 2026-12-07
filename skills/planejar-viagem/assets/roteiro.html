@@ -285,15 +285,16 @@ html[data-theme=dark] #bottom-nav {
 }
 .wx-rain{margin:.45rem 0 0;color:inherit;font-size:.83rem;line-height:1.35}
 .wx-rain strong{font-weight:750}
-.pdf-choice:not([hidden]){display:flex;align-items:center;gap:.4rem;min-height:44px;font-size:.9rem;font-weight:650}
-.pdf-choice input{accent-color:var(--brand)}
+.favorite-choice:not([hidden]){display:flex;align-items:center;gap:.4rem;min-height:44px;font-size:.9rem;font-weight:650}
+.favorite-choice input{accent-color:var(--brand)}
 .pdf-guide{font-size:.86rem;color:var(--muted)}
 .pdf-no-selection{display:none}
 @media print{
-  [data-pdf-experience]:not(.pdf-selected),.pdf-choice,.pdf-guide,.filterbar,.filter-empty{display:none!important}
+  [data-pdf-experience]:not(.pdf-selected),.favorite-choice,.pdf-guide,.filterbar,.filter-empty{display:none!important}
   .experience.pdf-selected[hidden]{display:block!important}
   .pdf-no-selection:not([hidden]){display:block}
 }
+@media screen and (min-width:900px){.trip .wx{margin-inline:auto}}
 </style>
 </head>
 <body>
@@ -332,7 +333,7 @@ html[data-theme=dark] #bottom-nav {
 <section id="v{{n}}-logistica"><h3><span aria-hidden="true">✈️</span> Ida e volta</h3><div class="card">{{LOGISTICA_IDA_VOLTA_n}}</div></section>
 <section id="v{{n}}-mapa"><h3><span aria-hidden="true">🗺️</span> Mapa e proximidade</h3><div class="card geo-card"><h4>Mapa regional e acesso</h4>{{CARTOGRAFIA_REGIONAL_REAL_OU_AVISO_n}}<h4>Mapa do entorno</h4>{{CARTOGRAFIA_LOCAL_REAL_OU_AVISO_n}}{{CARTOGRAFIA_SATELITE_REAL_OPCIONAL_n}}<h4>Legenda dos marcadores</h4><ul class="legend geo-legend">{{LEGENDA_MAPA_n}}</ul><h4>Distâncias e deslocamentos</h4><p class="caption">{{RESUMO_PROXIMIDADE_n}}</p><div class="table-wrap">{{TABELA_DISTANCIAS_TEMPOS_LINKS_n}}</div><div class="map-actions"><a class="cta" href="{{LINK_ROTA_MAPS_n}}" target="_blank" rel="noopener noreferrer">Ver rota ↗</a><a class="cta" href="{{LINK_LOCAL_MAPS_n}}" target="_blank" rel="noopener noreferrer">Abrir no Google Maps ↗</a></div></div></section>
 <section id="v{{n}}-dias"><h3><span aria-hidden="true">📅</span> Roteiro diário</h3><div class="card">{{ROTEIRO_DIA_A_DIA_n}}</div></section>
-<section id="v{{n}}-catalogo"><h3><span aria-hidden="true">🍽️</span> Outras experiências e opções extras</h3><div class="card experience-catalog"><div class="filterbar" hidden><label>Categoria<select data-filter="category"><option value="all">Todas</option><option value="natureza">Natureza</option><option value="cultura">Cultura</option><option value="gastronomia">Gastronomia</option><option value="lazer">Lazer</option><option value="eventos">Eventos</option></select></label><label>Clima<select data-filter="weather"><option value="all">Qualquer</option><option value="indoor">Coberto</option><option value="outdoor">Ao ar livre</option></select></label><label>Preço<select data-filter="price"><option value="all">Todos</option><option value="free">Gratuito</option><option value="paid">Pago</option></select></label><label><input type="checkbox" data-favorites-filter> Só favoritos</label></div><p class="pdf-guide" hidden>Marque os passeios que quer incluir no PDF. A impressão preserva as demais informações do roteiro e a cotação original.</p><p class="pdf-no-selection" hidden>Nenhum passeio selecionado para este PDF.</p><div class="experience-list">{{CATALOGO_AMPLIADO_n}}</div><p class="filter-empty" hidden>Nenhuma experiência corresponde aos filtros.</p></div></section>
+<section id="v{{n}}-catalogo"><h3><span aria-hidden="true">🍽️</span> Outras experiências e opções extras</h3><div class="card experience-catalog"><div class="filterbar" hidden><label>Categoria<select data-filter="category"><option value="all">Todas</option><option value="natureza">Natureza</option><option value="cultura">Cultura</option><option value="gastronomia">Gastronomia</option><option value="lazer">Lazer</option><option value="eventos">Eventos</option></select></label><label>Clima<select data-filter="weather"><option value="all">Qualquer</option><option value="indoor">Coberto</option><option value="outdoor">Ao ar livre</option></select></label><label>Preço<select data-filter="price"><option value="all">Todos</option><option value="free">Gratuito</option><option value="paid">Pago</option></select></label><label><input type="checkbox" data-favorites-filter> Só favoritos</label></div><p class="pdf-guide" hidden>Favorite os passeios que quer levar no PDF. A impressão preserva as demais informações do roteiro e a cotação original.</p><p class="pdf-no-selection" hidden>Nenhum passeio favoritado para este PDF.</p><div class="experience-list">{{CATALOGO_AMPLIADO_n}}</div><p class="filter-empty" hidden>Nenhuma experiência corresponde aos filtros.</p></div></section>
 <section id="v{{n}}-budget"><h3><span aria-hidden="true">💰</span> Orçamento completo</h3><div class="card budget-panel" data-budget="{{ESTADO_BUDGET_n}}"><div class="budget-signal"><strong>{{STATUS_ORCAMENTO_n}}</strong><span class="delta">{{SALDO_OU_EXCEDENTE_n}}</span><p>{{MOTIVO_FINANCEIRO_CURTO_n}}</p></div><p class="money">{{TOTAL_COMPARAVEL_n}}</p>{{ORCAMENTO_E_EXPLICACAO_SE_ACIMA_n}}<div class="cost-distribution-slot">{{DISTRIBUICAO_ORCAMENTO_n}}</div>{{SIMULADOR_FINANCEIRO_n}}</div></section>
 <section id="v{{n}}-preparo"><h3><span aria-hidden="true">🎒</span> Clima e preparo</h3><div class="card">{{PAINEL_WX_n}}{{CLIMA_ROUPAS_ALERTAS_n}}</div></section>
 <section id="v{{n}}-seguranca"><h3>🛡️ Segurança e bem-estar</h3><div class="safety-grid">{{DOSSIE_SEGURANCA_BEM_ESTAR_n}}</div></section>
@@ -373,10 +374,31 @@ html[data-theme=dark] #bottom-nav {
     trips.forEach(panel=>{panel.hidden=panel.id!==`viagem-${id}`;});
     if(focus){document.getElementById(`tab-${id}`)?.focus();}
   }
-  tabs.forEach(btn=>btn.addEventListener('click',()=>activate(btn.dataset.trip,true)));
+
+  function tripFromHash() {
+    const match = location.hash.match(/^#(?:v([1-4])-|viagem-([1-4])$)/);
+    return match?.[1] || match?.[2];
+  }
+  function openTripSummary(id) {
+    activate(id, true);
+    const summary = document.getElementById(`v${id}-resumo`);
+    if (!summary) return;
+    const hash = `#${summary.id}`;
+    if (location.hash === hash) summary.scrollIntoView();
+    else location.hash = hash;
+  }
+  function openTripFromHash() {
+    const id = tripFromHash();
+    if (!id) return;
+    activate(id);
+    document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  }
+  tabs.forEach(btn=>btn.addEventListener('click',()=>openTripSummary(btn.dataset.trip)));
   tablist.addEventListener('keydown',ev=>{const i=tabs.indexOf(document.activeElement);if(i<0)return;let j;if(ev.key==='ArrowRight'||ev.key==='ArrowDown')j=(i+1)%tabs.length;else if(ev.key==='ArrowLeft'||ev.key==='ArrowUp')j=(i-1+tabs.length)%tabs.length;else if(ev.key==='Home')j=0;else if(ev.key==='End')j=tabs.length-1;else return;ev.preventDefault();activate(tabs[j].dataset.trip,true);});
   jump.forEach(link=>link.addEventListener('click',ev=>{ev.preventDefault();const id=link.dataset.open;activate(id,false);document.getElementById(`viagem-${id}`)?.scrollIntoView({behavior:'smooth',block:'start'});}));
-  activate(recommended?.dataset.trip||'1');
+  activate(tripFromHash() || recommended?.dataset.trip || '1');
+  if (tripFromHash()) openTripFromHash();
+  window.addEventListener('hashchange', openTripFromHash);
   document.querySelectorAll('a[href^="http"]').forEach(a=>{a.setAttribute('target','_blank');a.setAttribute('rel','noopener noreferrer');});
 
   // v3.4: alternância explícita de provedor, sem tentativa de inspecionar iframe cross-origin.
@@ -396,7 +418,7 @@ html[data-theme=dark] #bottom-nav {
 
   function syncPdfExperiences() {
     for (const trip of trips) {
-      const choices = Array.from(trip.querySelectorAll('input[data-pdf-select]'));
+      const choices = Array.from(trip.querySelectorAll('input[data-favorite]'));
       const selected = new Set(choices.filter(choice => choice.checked).map(choice =>
         choice.closest('[data-pdf-experience]')?.dataset.pdfExperience
       ).filter(Boolean));
@@ -407,11 +429,11 @@ html[data-theme=dark] #bottom-nav {
       if (empty) empty.hidden = !choices.length || selected.size > 0;
     }
   }
-  document.querySelectorAll('.pdf-choice,.pdf-guide').forEach(control => { control.hidden = false; });
+  document.querySelectorAll('.favorite-choice,.pdf-guide').forEach(control => { control.hidden = false; });
   syncPdfExperiences();
   window.addEventListener('beforeprint', syncPdfExperiences);
   function updateChecks(){document.querySelectorAll('.checklist').forEach(c=>{const all=[...c.querySelectorAll('[data-save]')],n=all.filter(x=>x.checked).length;c.querySelector('.check-progress').textContent=`${n} de ${all.length} tarefas concluídas`;const p=c.querySelector('progress');p.max=all.length||1;p.value=n;});}
-  function filterCatalog(c){const filters=[...c.querySelectorAll('[data-filter]')],fav=c.querySelector('[data-favorites-filter]')?.checked;let count=0;c.querySelectorAll('.experience').forEach(e=>{const show=filters.every(f=>f.value==='all'||e.dataset[f.dataset.filter]===f.value)&&(!fav||e.querySelector('[data-save]:not([data-pdf-select])')?.checked);e.hidden=!show;if(show)count++;});c.querySelector('.filter-empty').hidden=count!==0;}
+  function filterCatalog(c){const filters=[...c.querySelectorAll('[data-filter]')],fav=c.querySelector('[data-favorites-filter]')?.checked;let count=0;c.querySelectorAll('.experience').forEach(e=>{const show=filters.every(f=>f.value==='all'||e.dataset[f.dataset.filter]===f.value)&&(!fav||e.querySelector('[data-favorite]')?.checked);e.hidden=!show;if(show)count++;});c.querySelector('.filter-empty').hidden=count!==0;}
   document.querySelectorAll('.experience-catalog').forEach(c=>{c.querySelector('.filterbar').hidden=false;c.addEventListener('change',()=>filterCatalog(c));filterCatalog(c);});document.addEventListener('change',updateChecks);updateChecks();
   function simulate(c){const base=Number(c.dataset.base),raw=c.dataset.limit??'',limit=raw===''?null:Number(raw),fields=[...c.querySelectorAll('[data-extra]')],out=c.querySelector('.sim-result');let total=Math.round(base*100);if(!Number.isFinite(base)||base<0||(c.dataset.base??'').trim()==='' || (limit!==null&&(!Number.isFinite(limit)||limit<0))){out.textContent='Simulação indisponível: dados financeiros incompletos.';out.dataset.budget='none';return;}for(const f of fields){if(f.type==='checkbox'&&!f.checked)continue;const value=f.type==='checkbox'?Number(f.dataset.extra):f.valueAsNumber;if(!Number.isFinite(value)||value<0){out.textContent='Informe valores válidos e não negativos.';out.dataset.budget='none';return;}total+=Math.round(value*100);}let fmt;try{fmt=new Intl.NumberFormat('pt-BR',{style:'currency',currency:c.dataset.currency||'BRL'});}catch{out.textContent='Moeda inválida.';return;}const delta=limit===null?null:total-Math.round(limit*100);out.dataset.budget=delta===null?'none':c.dataset.uncertain==='true'?'risk':delta>0?'over':'within';out.textContent=`Cenário simulado: ${fmt.format(total/100)}${delta===null?' — sem teto informado':delta>0?' — acima em '+fmt.format(delta/100):' — saldo de '+fmt.format(-delta/100)}${c.dataset.uncertain==='true'?' — valores incertos, confirme antes de contratar.':''}`;}
   document.querySelectorAll('.simulator').forEach(c=>{c.addEventListener('input',()=>simulate(c));simulate(c);});

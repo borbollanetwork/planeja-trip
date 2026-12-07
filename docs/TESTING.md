@@ -12,10 +12,10 @@
 - Teste offline e sem JavaScript. As quatro viagens devem ficar legíveis sem scripts. Teste tema, galeria, impressão e larguras de 280, 390, 768, 1280 e 1920 px.
 - Confira se capa, área principal, barra de controles e rodapé ocupam a largura do desktop a partir de 900 px. Verifique o vidro nos menus e a alternativa sólida na impressão e com transparência reduzida.
 - Com o sistema em tema escuro, abra os dois guias sem preferências salvas e confirme o tema Claro, inclusive sem JavaScript. Teste Escuro e Automático e confirme que limpar escolhas no Premium volta ao Claro.
-- Confira os totais abaixo dos nomes nas abas e os ícones com rótulos no menu flutuante do Premium. Teste seleção por teclado e encaixe em tela estreita.
-- Valide o painel de clima em previsão, histórico e sem dados. Na previsão, mostre chance publicada e fonte. No histórico, mostre frequência e amostra dos anos consultados, sem apresentar porcentagens como previsão diária.
+- Confira os totais abaixo dos nomes nas abas e os ícones com rótulos no menu flutuante do Premium. Teste seleção por teclado, clique no valor levando ao resumo da própria aba e encaixe em tela estreita.
+- Confira a centralização do painel de clima no desktop. Valide também previsão, histórico e falta de dados. Na previsão, mostre chance publicada e fonte. No histórico, mostre frequência e amostra dos anos consultados, sem apresentar porcentagens como previsão diária.
 - Em ambos os templates, confira se o banner cobre todo o rodapé e se os créditos sobrepostos ficam legíveis offline, sem JavaScript e na impressão. Em tela estreita, o texto deve quebrar sem rolagem lateral. Confira a abertura do guia sem o link «Ir ao comparativo».
-- Marque passeios em duas abas. Confira o PDF da aba ativa e o PDF com todas: inclua apenas os passeios marcados em cada roteiro, mantenha as demais informações e sinalize abas sem seleção. Confira se os filtros de tela e a opção Favoritar não alteram a lista do PDF.
+- Marque passeios em duas abas. Confira o PDF da aba ativa e o PDF com todas: inclua apenas os passeios marcados em cada roteiro, mantenha as demais informações e sinalize abas sem seleção. Favoritar é o único controle de seleção para o PDF. Confira se os demais filtros de tela preservam a seleção.
 - No Premium, confira persistência e limpeza local, filtro de favoritos, checklist, simulador e impressão da aba ativa. Quando disponível em ambos os provedores, teste o seletor de mapas. Offline, a legenda e as rotas documentadas devem continuar legíveis.
 
 ## Comportamento da skill
@@ -24,7 +24,7 @@
 - Teste a auditoria com um marcador malformado (`{{NOME_1}`), um atributo com marcador (`href="{{LINK_ROTA_MAPS_1}"`) e um painel só com cabeçalhos. Os três devem bloquear a entrega.
 - Teste com e sem teto. Se só houver duas opções viáveis, o guia deve ter duas abas de roteiro e duas de diagnóstico. Nenhuma opção elegível deve produzir selo de recomendação.
 - Teste um roteiro com dois municípios. Confira se o diretório lista hospitais, UPAs e prontos-socorros dos dois, apresenta endereços offline, reúne os serviços do mesmo estabelecimento e sinaliza categorias ou fontes inacessíveis.
-- Teste horários de comércio em um domingo e feriado. Confira se a fonte distingue o horário habitual do horário aplicável à data.
+- Teste múltiplas categorias de comércio, com mais de uma opção quando disponível, e horários de domingo e feriado. Confira se a fonte distingue o horário habitual do horário aplicável à data.
 - Teste um destino com pico em feriado e baixa temporada com atrações fechadas. Confira se o guia usa fontes para justificar a melhor janela e preserva datas já definidas no briefing.
 - Teste contatos de um guia e de uma agência local. Confira se os canais comerciais públicos, passeios e fontes aparecem em **Como contratar**, e se a falta de um canal verificado fica registrada como pendência.
 - Teste uma trilha com restrição de acesso e duas opções para comer com preços distintos. Confira a condição de acesso e as fontes da recomendação e do custo, com apenas as refeições escolhidas no total.

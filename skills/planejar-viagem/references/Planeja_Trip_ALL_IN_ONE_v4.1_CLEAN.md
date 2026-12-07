@@ -109,7 +109,7 @@ Converta o briefing em critérios obrigatórios, preferências flexíveis e perg
 
 ### 5.2. Descoberta ampla
 - Metas, quando o mercado e os recursos permitirem: 12–25 hospedagens candidatas, 4–8 combinações de ida e volta, 3 ou mais canais por hospedagem finalista e 15–30 experiências candidatas por destino (metas iniciais, nunca tetos). Registre quantas foram efetivamente consultadas e explique quando forem menos.
-- **Canais de hospedagem:** Booking.com, Hoteis.com, Airbnb, Decolar, Trivago, Google Hotels e sites oficiais. **Aéreo:** Google Flights, companhias, Decolar, Skyscanner/KAYAK. Trivago é metabusca, não fornecedor final. Não trate a mesma oferta replicada por agregadores como fontes independentes.
+- **Canais de hospedagem:** Booking.com, Hoteis.com, Airbnb, Decolar, Trivago, Google Hotels e sites oficiais. Consulte o motor público Cloudbeds quando a propriedade o indicar como canal de reservas. **Rodoviário:** consulte as viações, Buser, Quero Passagem e ClickBus nas rotas atendidas. Diferencie linha regular de fretamento e confirme ponto de embarque, taxas e regras de ida e volta. **Aéreo:** Google Flights, companhias, Decolar, Skyscanner/KAYAK. Trivago é metabusca, não fornecedor final. Não trate a mesma oferta replicada por agregadores como fontes independentes.
 - Se um canal bloquear o acesso, não retornar resultado ou não se aplicar, registre o motivo e entregue o **link de busca pré-preenchido** (seção 5.5). Não contorne autenticação, paywall ou controles técnicos.
 
 ### 5.3. Validação cruzada
@@ -171,20 +171,20 @@ As seis etapas são frentes de investigação, não limite de chamadas; podem se
 
 - Pesquise **para cada uma das quatro opções**: o que fazer, atrações gratuitas, mirantes, parques, trilhas, museus, praias, feiras, mercados, gastronomia local (prato, produto e o que pedir), **agenda de eventos nas datas reais** (confirmada na fonte organizadora) e alternativas para chuva. Não presuma interesse em vida noturna, álcool ou atividades de risco.
 - **Catálogo amplo:** inclua o máximo de passeios, pontos turísticos e experiências verificadas que sejam relevantes para a viagem. Organize por categoria e localidade, elimine duplicatas e inclua opções gratuitas e pagas quando disponíveis. Continue a busca enquanto houver opções distintas e compatíveis. Use descrições concisas se houver limite de resposta.
-- **Seleção para PDF:** cada passeio selecionável começa desmarcado e tem a caixa «Incluir no PDF». Use a marcação do Anexo B.4. Reutilize a mesma chave para referências ao passeio no roteiro diário ou em outros blocos imprimíveis. Marque só a linha ou o bloco da atividade. Preserve datas, horários de chegada e partida, transporte essencial e as demais informações. Com nenhuma seleção, imprima as demais seções e informe que nenhum passeio foi selecionado. Mantenha os filtros de tela independentes da seleção e preserve o orçamento cotado.
+- **Seleção para PDF:** cada passeio selecionável começa desmarcado e tem uma única caixa «Favoritar». Use essa mesma seleção para o filtro de favoritos e para o PDF. Use a marcação do Anexo B.4. Reutilize a mesma chave para referências ao passeio no roteiro diário ou em outros blocos imprimíveis. Marque só a linha ou o bloco da atividade. Preserve datas, horários de chegada e partida, transporte essencial e as demais informações. Com nenhuma seleção, imprima as demais seções e informe que nenhum passeio foi selecionado. Mantenha os filtros de tela independentes da seleção e preserve o orçamento cotado.
 - **Temporada e movimento turístico:** em **Informações úteis / Temporadas**, indique por destino quais meses, feriados e eventos costumam concentrar mais visitantes e quais janelas fora de temporada melhor atendem às prioridades informadas. Priorize séries de visitação, observatórios de turismo ou dados oficiais de ocupação. Na falta deles, use calendário de eventos, ocupação ou preços com fonte como indícios e identifique a estimativa. Informe fonte, data e período dos dados. Considere clima, funcionamento de atrações, transporte e preços ao sugerir datas. Se as datas já estiverem definidas, descreva o movimento esperado para o período e apresente outras janelas como alternativas. Declare quando faltarem dados locais para recomendar uma janela.
 - Para cada experiência: nome real, categoria, por que vale a pena, foto quando possível, endereço, **horário e dias de funcionamento nas datas da viagem**, duração, preço por pessoa e por grupo, reserva, acessibilidade, deslocamento desde a base daquela aba, retorno viável, link e fonte.
 - **Onde comer:** ofereça opções bem avaliadas e opções econômicas ou de bom custo-benefício perto da base e das paradas de cada roteiro, conforme o orçamento e as restrições alimentares informadas. Para sustentar a recomendação, informe a nota, o número de avaliações, a plataforma e a data da consulta quando disponíveis. Para sustentar o custo-benefício, mostre a faixa de preço por pessoa com fonte e indique se é estimativa. Inclua endereço, horário compatível com o roteiro e o que pedir. Some ao orçamento apenas as refeições escolhidas para aquele roteiro.
 - **Caminhada, corrida e escalada:** quando houver opções adequadas ao roteiro ou o viajante pedir, pesquise rotas ou trilhas com acesso permitido e condições compatíveis com o nível informado. Registre início e fim ou ponto de retorno, distância e duração, ganho de elevação e dificuldade quando publicados, forma de acesso, sinalização, restrições e fonte ou mapa verificado. Para escalada, confirme o tipo de atividade, graduação, eventuais exigências de autorização, guia ou equipamento e condições de acesso. Se não houver opção compatível ou as condições não puderem ser confirmadas, sinalize a lacuna.
 - **Guias e agências de turismo local:** pesquise profissionais e agências que atendam ao destino e ofereçam passeios compatíveis com o roteiro. Em **Como contratar**, informe nome comercial, município ou área atendida, tipos de passeio e pelo menos um canal comercial publicado pelo prestador, como site oficial, telefone, WhatsApp ou e-mail. Cite a fonte e a data da consulta. Quando houver cadastro oficial aplicável, confira o registro e diga se foi possível verificá-lo. Use apenas contatos comerciais públicos. Preço e disponibilidade precisam de confirmação pelo viajante. Se não houver contato verificável, registre a pendência e indique o diretório oficial de turismo local, quando disponível.
-- Monte um roteiro diário equilibrado: refeições, pausas, deslocamentos entre paradas consecutivas e **plano B por dia**. Separe o catálogo opcional do roteiro cotado e não some alternativas mutuamente exclusivas.
+- Monte um plano principal para cada dia com refeições, pausas e deslocamentos. Quando houver opções verificadas suficientes, inclua duas alternativas distintas por dia, como uma versão econômica ou curta e outra para chuva ou ritmo mais leve. Informe para cada alternativa o que ela substitui, a sequência das paradas, os horários, o deslocamento e o impacto no orçamento. Separe alternativas mutuamente exclusivas do total cotado. Use a mesma chave de favoritos quando um passeio aparecer no catálogo e em qualquer sequência do dia.
 - Exportação ICS (opcional, nível Premium/Compatível): link estático `<a download="roteiro-ID.ics" href="data:text/calendar;charset=utf-8,...">` com um `VEVENT` por atividade (`DTSTART`/`DTEND` em horário local, `SUMMARY`, `LOCATION`), texto escapado conforme RFC 5545. Sem dados pessoais.
 
 ## 9. SAFETY — segurança, bem-estar e serviços essenciais
 
 - Use fontes oficiais (prefeitura, Defesa Civil, saúde, meteorologia, trânsito, polícia, bombeiros, órgão ambiental, avisos consulares) cruzadas com fontes locais confiáveis. Não rotule bairros como seguros ou perigosos com base em estereótipo ou ausência de notícias; explicite o recorte e a data.
 - Cubra: golpes documentados, transporte autorizado, retorno noturno, farmácias e mercados próximos (nome, endereço, horário se confirmado, link no Maps), água, sol, repelente, balneabilidade e mar (por trecho e data, pelo órgão competente), trilhas (regras e guia), conectividade, pagamento e costumes.
-- **Informações úteis / Comércio local:** quando disponíveis, inclua horários de abertura e fechamento de comércios úteis perto da base e das paradas, como mercados, farmácias, padarias e lojas de conveniência. Por estabelecimento, informe nome, endereço, dias da semana e janela de funcionamento para as datas da viagem, com fonte e data da consulta. Confira feriados, domingos e horários especiais quando aplicáveis. Se a fonte só publicar horário habitual, identifique-o como tal. Se não der para confirmar, informe a pendência em vez de extrapolar.
+- **Informações úteis / Comércio local:** quando disponíveis, inclua horários de abertura e fechamento de comércios úteis perto da base e das paradas, como mercados, farmácias, padarias, lojas de conveniência, feiras, lavanderias e postos de combustível quando úteis ao roteiro. Amplie a lista por categoria e por área visitada. Sempre que disponíveis, inclua uma segunda opção útil por categoria, como uma unidade noturna, aberta aos domingos ou de outro bairro. Por estabelecimento, informe nome, endereço, dias da semana e janela de funcionamento para as datas da viagem, com fonte e data da consulta. Confira feriados, domingos e horários especiais quando aplicáveis. Se a fonte só publicar horário habitual, identifique-o como tal. Se não der para confirmar, informe a pendência em vez de extrapolar.
 - **Diretório de saúde da região:** em cada roteiro viável, liste todos os hospitais, UPAs e prontos-socorros públicos e privados identificados para a região do destino. Use os municípios informados no briefing ou abrangidos pelo roteiro. Se o destino for uma cidade ou bairro isolado, cubra o município inteiro e sinalize unidades de municípios vizinhos como apoio adicional quando relevantes. Explicite o recorte. A proximidade da hospedagem ou da base serve para ordenar ou destacar as opções, sem limitar a busca.
 - Consulte o cadastro oficial de estabelecimentos de saúde e os diretórios das secretarias de saúde ou redes locais, conforme disponíveis. Cruze as listas, cubra todas as categorias por município e elimine duplicatas pela unidade física. Se um hospital tem pronto-socorro no mesmo endereço, registre-o uma vez e identifique ambos os serviços. Se uma fonte estiver incompleta ou inacessível, marque a cobertura como parcial e diga quais municípios ou categorias ficaram sem verificação. Uma busca sem resultado não comprova ausência de unidades.
 - Em **Segurança e bem-estar / Emergências e apoio**, registre para cada unidade nome, município, tipo, endereço público completo, telefone institucional se verificado, horário e modalidade de atendimento de urgência quando confirmados, link do mapa, fonte e data da consulta. Deixe os endereços e telefones disponíveis em texto para leitura offline. Distinga pronto atendimento de porta aberta, acesso por encaminhamento ou regulação, atendimento sem urgência e condição pendente de confirmação.
@@ -192,7 +192,7 @@ As seis etapas são frentes de investigação, não limite de chamadas; podem se
 
 ## 10. WEATHER — painel climático compacto
 
-Cada aba tem, na seção **Clima e preparo**, o componente `.wx` (Anexo A ou equivalente compacto C): fundo discreto, título com cidade e período, e um cartão compacto por dia da viagem com data, ícone quando disponível, condição em texto e temperaturas mínima e máxima. Use tipografia moderada e espaçamento curto. Mantenha as fontes e destaque os alertas oficiais quando houver.
+Cada aba tem, na seção **Clima e preparo**, o componente `.wx` (Anexo A ou equivalente compacto C): fundo discreto, título com cidade e período, e um cartão compacto por dia da viagem com data, ícone quando disponível, condição em texto e temperaturas mínima e máxima. Use tipografia moderada e espaçamento curto. No desktop, centralize o painel na área de conteúdo. Mantenha as fontes e destaque os alertas oficiais quando houver.
 
 - **Datas:** um cartão para cada dia entre a ida e a volta, no fuso do destino. Para vários destinos, um `.wx` por cidade.
 - **Previsão meteorológica (`forecast`):** use somente os dias cobertos pela janela do provedor para o destino. Por dia, inclua a chance de chuva publicada, o período que ela cobre, a fonte e a data e hora da consulta. Se a fonte definir o evento como chuva ou não chuva para o mesmo período, mostre também seu complemento (100% menos a chance publicada). Se a probabilidade faltar, escreva **Chance de chuva indisponível**. Nunca trate dado ausente como 0%.
@@ -206,7 +206,7 @@ Cada aba tem, na seção **Clima e preparo**, o componente `.wx` (Anexo A ou equ
 
 ## 11. MEDIA — fotografia offline prioritária e banner obrigatório
 
-- Banner turístico real do destino exato, com legenda e crédito. Cada hospedagem-base e alternativa visualmente comparada deve ter galeria própria. Pesquise fachada, entrada, recepção, quarto da categoria cotada, banheiro, café, áreas comuns, piscina/lazer, vista, acessibilidade, acesso e entorno, quando existirem. Confirme propriedade, cidade e categoria; não misture hotéis. Duplicatas e recortes não contam.
+- Banner turístico real do destino exato, com legenda e crédito. Cada hotel, pousada ou Airbnb selecionado como base ou alternativa visualmente comparada deve ter sua própria galeria. Busque várias fotos distintas por propriedade e inclua pelo menos quatro quando houver material elegível. Se a primeira consulta devolver uma única foto, faça buscas adicionais no site oficial, no motor público de reservas ou no anúncio da própria propriedade. Mostre quantas fotos foram incluídas e explique quando só uma estiver disponível. Pesquise fachada, entrada, recepção, quarto da categoria cotada, banheiro, café, áreas comuns, piscina/lazer, vista, acessibilidade, acesso e entorno, quando existirem. Confirme propriedade, cidade e categoria; não misture hotéis. Duplicatas e recortes não contam.
 - Meta inicial: 12–20 fotografias distintas e úteis por hospedagem, podendo superar amplamente esse número. Busque site oficial, galerias públicas autorizadas, material de imprensa, Wikimedia Commons, páginas de reservas e outras fontes de descoberta. Esgote alternativas legítimas antes de declarar ausência; respeite autoria, condições de reutilização e controles de acesso. Uso privado não é autorização automática.
 - **Prioridade alta em qualquer motor:** baixe bytes reais por ferramenta disponível, valide assinatura, MIME, dimensões e decodificação; incorpore via `data:image/jpeg;base64,...`, PNG ou WebP. Não invente base64, não confunda thumbnail de busca com arquivo obtido. Use resolução adequada para ampliação, preferencialmente 1200–2000 px ou maior quando útil. Com ferramenta de arquivo, use compressão e deduplicação quando úteis e escreva em blocos locais se necessário. Na entrega por chat, reduza as galerias opcionais somente se o limite de resposta ameaçar o HTML completo, conforme a seção 3. Reutilize a mesma imagem na ampliação sem nova cópia quando possível.
 - Se bytes realmente inacessíveis depois de rodadas alternativas, use URL HTTPS direta real como complemento online, com aviso por foto e fonte; link de galeria externa é último recurso. Não anuncie offline completo se houver mídia remota. Não deixe de entregar o HTML por indisponibilidade de mídia.
@@ -283,7 +283,7 @@ Regras:
 
 **Ordem do documento:** hero (banner, título, período, viajantes, orçamento e data da pesquisa) → comparativo (contexto do orçamento, legenda do semáforo, recomendação e motivo, quatro cards, **tabela de decisão rápida**, premissas) → abas → quatro painéis.
 
-**Menus do guia:** mantenha as abas superiores compactas, com o nome e o total do grupo em fonte menor abaixo. Use o mesmo valor do comparativo. Quando não houver total, mostre «Total pendente». Preserve o ponto de status, o realce da aba ativa e a estrela da opção recomendada. No Premium, mantenha o menu flutuante de baixo translúcido, com ícones acompanhados pelos nomes das seções.
+**Menus do guia:** mantenha as abas superiores compactas, com o nome e o total do grupo em fonte menor abaixo. Use o mesmo valor do comparativo. Quando não houver total, mostre «Total pendente». Preserve o ponto de status, o realce da aba ativa e a estrela da opção recomendada. Ao clicar no nome ou no valor da aba superior, ative o roteiro e leve o leitor à seção de visão geral da própria aba (por exemplo, `#v3-resumo`). No Premium, mantenha o menu flutuante de baixo translúcido, com ícones acompanhados pelos nomes das seções.
 
 **Quatro abas descritivas:** nomes reais e únicos (por exemplo "Econômica · Pousada X", "Conforto · Hotel Y"), nunca "A/B/C" nem só números. `data-recommended` vai em **exatamente um** botão, o da opção recomendada, ou em nenhum. A aba recomendada abre primeiro.
 
@@ -295,7 +295,7 @@ Regras:
 | Hospedagem | Dados da seção 7, CTA "Ver fotos", galeria, tabela por canal, alternativas |
 | Ida e volta | Timeline porta a porta (seção 6) com plano B |
 | Mapa e proximidade | Seção 12 |
-| Roteiro diário | Dia a dia com horários, refeições, trajetos, custos, plano B e ICS opcional. Inclua rotas e trilhas quando aplicáveis (seção 8) |
+| Roteiro diário | Dia a dia com horários, refeições, trajetos, custos, plano B e ICS opcional. Inclua alternativas por dia e rotas ou trilhas quando aplicáveis (seção 8) |
 | Outras experiências | Catálogo amplo de passeios selecionáveis para PDF e opções bem avaliadas ou econômicas para comer. O Premium oferece filtros. |
 | Orçamento completo | Ledger, semáforo, total comparável, custo por dia, barra empilhada, simulador, **validade da cotação** |
 | Clima e preparo | Painel compacto `.wx` com chance de chuva publicada ou estimativa histórica rotulada (seção 10), mala e preparo |
@@ -663,15 +663,16 @@ html[data-theme=dark] #bottom-nav {
 }
 .wx-rain{margin:.45rem 0 0;color:inherit;font-size:.83rem;line-height:1.35}
 .wx-rain strong{font-weight:750}
-.pdf-choice:not([hidden]){display:flex;align-items:center;gap:.4rem;min-height:44px;font-size:.9rem;font-weight:650}
-.pdf-choice input{accent-color:var(--brand)}
+.favorite-choice:not([hidden]){display:flex;align-items:center;gap:.4rem;min-height:44px;font-size:.9rem;font-weight:650}
+.favorite-choice input{accent-color:var(--brand)}
 .pdf-guide{font-size:.86rem;color:var(--muted)}
 .pdf-no-selection{display:none}
 @media print{
-  [data-pdf-experience]:not(.pdf-selected),.pdf-choice,.pdf-guide,.filterbar,.filter-empty{display:none!important}
+  [data-pdf-experience]:not(.pdf-selected),.favorite-choice,.pdf-guide,.filterbar,.filter-empty{display:none!important}
   .experience.pdf-selected[hidden]{display:block!important}
   .pdf-no-selection:not([hidden]){display:block}
 }
+@media screen and (min-width:900px){.trip .wx{margin-inline:auto}}
 </style>
 </head>
 <body>
@@ -710,7 +711,7 @@ html[data-theme=dark] #bottom-nav {
 <section id="v{{n}}-logistica"><h3><span aria-hidden="true">✈️</span> Ida e volta</h3><div class="card">{{LOGISTICA_IDA_VOLTA_n}}</div></section>
 <section id="v{{n}}-mapa"><h3><span aria-hidden="true">🗺️</span> Mapa e proximidade</h3><div class="card geo-card"><h4>Mapa regional e acesso</h4>{{CARTOGRAFIA_REGIONAL_REAL_OU_AVISO_n}}<h4>Mapa do entorno</h4>{{CARTOGRAFIA_LOCAL_REAL_OU_AVISO_n}}{{CARTOGRAFIA_SATELITE_REAL_OPCIONAL_n}}<h4>Legenda dos marcadores</h4><ul class="legend geo-legend">{{LEGENDA_MAPA_n}}</ul><h4>Distâncias e deslocamentos</h4><p class="caption">{{RESUMO_PROXIMIDADE_n}}</p><div class="table-wrap">{{TABELA_DISTANCIAS_TEMPOS_LINKS_n}}</div><div class="map-actions"><a class="cta" href="{{LINK_ROTA_MAPS_n}}" target="_blank" rel="noopener noreferrer">Ver rota ↗</a><a class="cta" href="{{LINK_LOCAL_MAPS_n}}" target="_blank" rel="noopener noreferrer">Abrir no Google Maps ↗</a></div></div></section>
 <section id="v{{n}}-dias"><h3><span aria-hidden="true">📅</span> Roteiro diário</h3><div class="card">{{ROTEIRO_DIA_A_DIA_n}}</div></section>
-<section id="v{{n}}-catalogo"><h3><span aria-hidden="true">🍽️</span> Outras experiências e opções extras</h3><div class="card experience-catalog"><div class="filterbar" hidden><label>Categoria<select data-filter="category"><option value="all">Todas</option><option value="natureza">Natureza</option><option value="cultura">Cultura</option><option value="gastronomia">Gastronomia</option><option value="lazer">Lazer</option><option value="eventos">Eventos</option></select></label><label>Clima<select data-filter="weather"><option value="all">Qualquer</option><option value="indoor">Coberto</option><option value="outdoor">Ao ar livre</option></select></label><label>Preço<select data-filter="price"><option value="all">Todos</option><option value="free">Gratuito</option><option value="paid">Pago</option></select></label><label><input type="checkbox" data-favorites-filter> Só favoritos</label></div><p class="pdf-guide" hidden>Marque os passeios que quer incluir no PDF. A impressão preserva as demais informações do roteiro e a cotação original.</p><p class="pdf-no-selection" hidden>Nenhum passeio selecionado para este PDF.</p><div class="experience-list">{{CATALOGO_AMPLIADO_n}}</div><p class="filter-empty" hidden>Nenhuma experiência corresponde aos filtros.</p></div></section>
+<section id="v{{n}}-catalogo"><h3><span aria-hidden="true">🍽️</span> Outras experiências e opções extras</h3><div class="card experience-catalog"><div class="filterbar" hidden><label>Categoria<select data-filter="category"><option value="all">Todas</option><option value="natureza">Natureza</option><option value="cultura">Cultura</option><option value="gastronomia">Gastronomia</option><option value="lazer">Lazer</option><option value="eventos">Eventos</option></select></label><label>Clima<select data-filter="weather"><option value="all">Qualquer</option><option value="indoor">Coberto</option><option value="outdoor">Ao ar livre</option></select></label><label>Preço<select data-filter="price"><option value="all">Todos</option><option value="free">Gratuito</option><option value="paid">Pago</option></select></label><label><input type="checkbox" data-favorites-filter> Só favoritos</label></div><p class="pdf-guide" hidden>Favorite os passeios que quer levar no PDF. A impressão preserva as demais informações do roteiro e a cotação original.</p><p class="pdf-no-selection" hidden>Nenhum passeio favoritado para este PDF.</p><div class="experience-list">{{CATALOGO_AMPLIADO_n}}</div><p class="filter-empty" hidden>Nenhuma experiência corresponde aos filtros.</p></div></section>
 <section id="v{{n}}-budget"><h3><span aria-hidden="true">💰</span> Orçamento completo</h3><div class="card budget-panel" data-budget="{{ESTADO_BUDGET_n}}"><div class="budget-signal"><strong>{{STATUS_ORCAMENTO_n}}</strong><span class="delta">{{SALDO_OU_EXCEDENTE_n}}</span><p>{{MOTIVO_FINANCEIRO_CURTO_n}}</p></div><p class="money">{{TOTAL_COMPARAVEL_n}}</p>{{ORCAMENTO_E_EXPLICACAO_SE_ACIMA_n}}<div class="cost-distribution-slot">{{DISTRIBUICAO_ORCAMENTO_n}}</div>{{SIMULADOR_FINANCEIRO_n}}</div></section>
 <section id="v{{n}}-preparo"><h3><span aria-hidden="true">🎒</span> Clima e preparo</h3><div class="card">{{PAINEL_WX_n}}{{CLIMA_ROUPAS_ALERTAS_n}}</div></section>
 <section id="v{{n}}-seguranca"><h3>🛡️ Segurança e bem-estar</h3><div class="safety-grid">{{DOSSIE_SEGURANCA_BEM_ESTAR_n}}</div></section>
@@ -751,10 +752,31 @@ html[data-theme=dark] #bottom-nav {
     trips.forEach(panel=>{panel.hidden=panel.id!==`viagem-${id}`;});
     if(focus){document.getElementById(`tab-${id}`)?.focus();}
   }
-  tabs.forEach(btn=>btn.addEventListener('click',()=>activate(btn.dataset.trip,true)));
+
+  function tripFromHash() {
+    const match = location.hash.match(/^#(?:v([1-4])-|viagem-([1-4])$)/);
+    return match?.[1] || match?.[2];
+  }
+  function openTripSummary(id) {
+    activate(id, true);
+    const summary = document.getElementById(`v${id}-resumo`);
+    if (!summary) return;
+    const hash = `#${summary.id}`;
+    if (location.hash === hash) summary.scrollIntoView();
+    else location.hash = hash;
+  }
+  function openTripFromHash() {
+    const id = tripFromHash();
+    if (!id) return;
+    activate(id);
+    document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  }
+  tabs.forEach(btn=>btn.addEventListener('click',()=>openTripSummary(btn.dataset.trip)));
   tablist.addEventListener('keydown',ev=>{const i=tabs.indexOf(document.activeElement);if(i<0)return;let j;if(ev.key==='ArrowRight'||ev.key==='ArrowDown')j=(i+1)%tabs.length;else if(ev.key==='ArrowLeft'||ev.key==='ArrowUp')j=(i-1+tabs.length)%tabs.length;else if(ev.key==='Home')j=0;else if(ev.key==='End')j=tabs.length-1;else return;ev.preventDefault();activate(tabs[j].dataset.trip,true);});
   jump.forEach(link=>link.addEventListener('click',ev=>{ev.preventDefault();const id=link.dataset.open;activate(id,false);document.getElementById(`viagem-${id}`)?.scrollIntoView({behavior:'smooth',block:'start'});}));
-  activate(recommended?.dataset.trip||'1');
+  activate(tripFromHash() || recommended?.dataset.trip || '1');
+  if (tripFromHash()) openTripFromHash();
+  window.addEventListener('hashchange', openTripFromHash);
   document.querySelectorAll('a[href^="http"]').forEach(a=>{a.setAttribute('target','_blank');a.setAttribute('rel','noopener noreferrer');});
 
   // v3.4: alternância explícita de provedor, sem tentativa de inspecionar iframe cross-origin.
@@ -774,7 +796,7 @@ html[data-theme=dark] #bottom-nav {
 
   function syncPdfExperiences() {
     for (const trip of trips) {
-      const choices = Array.from(trip.querySelectorAll('input[data-pdf-select]'));
+      const choices = Array.from(trip.querySelectorAll('input[data-favorite]'));
       const selected = new Set(choices.filter(choice => choice.checked).map(choice =>
         choice.closest('[data-pdf-experience]')?.dataset.pdfExperience
       ).filter(Boolean));
@@ -785,11 +807,11 @@ html[data-theme=dark] #bottom-nav {
       if (empty) empty.hidden = !choices.length || selected.size > 0;
     }
   }
-  document.querySelectorAll('.pdf-choice,.pdf-guide').forEach(control => { control.hidden = false; });
+  document.querySelectorAll('.favorite-choice,.pdf-guide').forEach(control => { control.hidden = false; });
   syncPdfExperiences();
   window.addEventListener('beforeprint', syncPdfExperiences);
   function updateChecks(){document.querySelectorAll('.checklist').forEach(c=>{const all=[...c.querySelectorAll('[data-save]')],n=all.filter(x=>x.checked).length;c.querySelector('.check-progress').textContent=`${n} de ${all.length} tarefas concluídas`;const p=c.querySelector('progress');p.max=all.length||1;p.value=n;});}
-  function filterCatalog(c){const filters=[...c.querySelectorAll('[data-filter]')],fav=c.querySelector('[data-favorites-filter]')?.checked;let count=0;c.querySelectorAll('.experience').forEach(e=>{const show=filters.every(f=>f.value==='all'||e.dataset[f.dataset.filter]===f.value)&&(!fav||e.querySelector('[data-save]:not([data-pdf-select])')?.checked);e.hidden=!show;if(show)count++;});c.querySelector('.filter-empty').hidden=count!==0;}
+  function filterCatalog(c){const filters=[...c.querySelectorAll('[data-filter]')],fav=c.querySelector('[data-favorites-filter]')?.checked;let count=0;c.querySelectorAll('.experience').forEach(e=>{const show=filters.every(f=>f.value==='all'||e.dataset[f.dataset.filter]===f.value)&&(!fav||e.querySelector('[data-favorite]')?.checked);e.hidden=!show;if(show)count++;});c.querySelector('.filter-empty').hidden=count!==0;}
   document.querySelectorAll('.experience-catalog').forEach(c=>{c.querySelector('.filterbar').hidden=false;c.addEventListener('change',()=>filterCatalog(c));filterCatalog(c);});document.addEventListener('change',updateChecks);updateChecks();
   function simulate(c){const base=Number(c.dataset.base),raw=c.dataset.limit??'',limit=raw===''?null:Number(raw),fields=[...c.querySelectorAll('[data-extra]')],out=c.querySelector('.sim-result');let total=Math.round(base*100);if(!Number.isFinite(base)||base<0||(c.dataset.base??'').trim()==='' || (limit!==null&&(!Number.isFinite(limit)||limit<0))){out.textContent='Simulação indisponível: dados financeiros incompletos.';out.dataset.budget='none';return;}for(const f of fields){if(f.type==='checkbox'&&!f.checked)continue;const value=f.type==='checkbox'?Number(f.dataset.extra):f.valueAsNumber;if(!Number.isFinite(value)||value<0){out.textContent='Informe valores válidos e não negativos.';out.dataset.budget='none';return;}total+=Math.round(value*100);}let fmt;try{fmt=new Intl.NumberFormat('pt-BR',{style:'currency',currency:c.dataset.currency||'BRL'});}catch{out.textContent='Moeda inválida.';return;}const delta=limit===null?null:total-Math.round(limit*100);out.dataset.budget=delta===null?'none':c.dataset.uncertain==='true'?'risk':delta>0?'over':'within';out.textContent=`Cenário simulado: ${fmt.format(total/100)}${delta===null?' — sem teto informado':delta>0?' — acima em '+fmt.format(delta/100):' — saldo de '+fmt.format(-delta/100)}${c.dataset.uncertain==='true'?' — valores incertos, confirme antes de contratar.':''}`;}
   document.querySelectorAll('.simulator').forEach(c=>{c.addEventListener('input',()=>simulate(c));simulate(c);});
@@ -857,10 +879,10 @@ Em qualquer nível, URL HTTPS real é fallback excepcional após tentativa de ob
 
 **B.4 — Experiência, checklist, alerta, simulador, barra empilhada e mapa online:**
 
-Para cada passeio, use uma chave `data-pdf-experience` única na aba, com um único checkbox de seleção no catálogo. Inclua o nome do passeio no rótulo acessível do checkbox, por exemplo `aria-label="Incluir Nome do passeio no PDF"`, escapando o nome. O atributo `data-save` único preserva a seleção no Premium. Reutilize a mesma chave só nos blocos que reproduzem aquele passeio. No Compacto, use a mesma caixa de seleção. O botão de favoritos é exclusivo do Premium. Não coloque informações de logística essenciais dentro de um bloco selecionável.
+Para cada passeio, use uma chave `data-pdf-experience` única na aba, com um único checkbox `data-favorite` no catálogo. Inclua o nome do passeio no rótulo acessível do checkbox, por exemplo `aria-label="Favoritar Nome do passeio"`, escapando o nome. O atributo `data-save` único preserva a seleção no Premium. Reutilize a mesma chave só nos blocos que reproduzem aquele passeio. Use a caixa «Favoritar» nos dois motores. O filtro «Só favoritos» fica no Premium. Não coloque informações de logística essenciais dentro de um bloco selecionável.
 
 ```html
-<article class="card experience" data-pdf-experience="v1-passeio-01" data-category="natureza" data-weather="outdoor" data-price="free"><h4>Nome real</h4><p>Dados completos, acesso e fontes.</p><label class="pdf-choice" hidden><input type="checkbox" data-pdf-select data-save="v1-pdf-01"> Incluir no PDF</label><label><input type="checkbox" data-save="v1-fav-01"> Favoritar</label></article>
+<article class="card experience" data-pdf-experience="v1-passeio-01" data-category="natureza" data-weather="outdoor" data-price="free"><h4>Nome real</h4><p>Dados completos, acesso e fontes.</p><label class="favorite-choice" hidden><input type="checkbox" data-favorite data-save="v1-fav-01"> Favoritar</label></article>
 <!-- Exemplo sintético da mesma atividade no roteiro diário. Preserve a chave nas duas ocorrências. -->
 <p data-pdf-experience="v1-passeio-01">10h · Nome real do passeio</p>
 <label><input type="checkbox" data-save="v1-check-01"> Tarefa real de preparação</label>
@@ -912,7 +934,7 @@ function osmEmbed(west,south,east,north,lat,lon){
 
 ## Anexo C — MOTOR COMPACTO INDEPENDENTE
 
-Use este HTML quando o motor A for inviável ou houver risco de saída truncada. É autossuficiente, não copie CSS/JS de A. Preencha todos os marcadores, repita o card, botão e painel de n=1 a 4 conforme a seção 16, sem deixar comentários de montagem. Use os componentes HTML semânticos descritos nos módulos; a distribuição segue B.4 (classes abaixo). O rodapé já inclui o banner leve em base64. Com limite de resposta, preserve os dados essenciais e reduza primeiro as galerias opcionais conforme a seção 3. Os campos HTML são fragmentos sanitizados, não texto bruto; todos os demais escapados. Nos painéis de diagnóstico, indique total pendente e motivo em vez de inventar. Use o atributo `data-recommended` no botão escolhido, classe `recommended` no card/painel e selo textual nos três, ou nenhum. IDs/links únicos. Monte a seleção de passeios conforme B.4. Para mapas, use o iframe e tabela da seção 12; escolha Google ou OSM válido, links para ambos quando disponíveis. Se necessário, dois links externos de provedor substituem o seletor interativo. Clima: preencha `MODO_CLIMA_n` com `forecast`, `climatology` ou `pending`. Use `.day` por data com condição, mínima/máxima, chance de chuva quando verificada, dicas e fonte. Use selo `.wx-badge` para identificar médias históricas ou dados pendentes. Para chuva, use `.wx-rain` e as regras da seção 10. O histórico mostra frequência observada para o período, com amostra e fonte. Barra de custos: B.4, valores em centavos. Galeria: figure/img/figcaption de B.3. Use links externos em nova aba desde a escrita. O script é opcional para leitura, não para acesso aos dados. Não inclua exemplos sintéticos na entrega.
+Use este HTML quando o motor A for inviável ou houver risco de saída truncada. É autossuficiente, não copie CSS/JS de A. Preencha todos os marcadores, repita o card, botão e painel de n=1 a 4 conforme a seção 16, sem deixar comentários de montagem. Use os componentes HTML semânticos descritos nos módulos; a distribuição segue B.4 (classes abaixo). O rodapé já inclui o banner leve em base64. Com limite de resposta, preserve os dados essenciais e reduza primeiro as galerias opcionais conforme a seção 3. Os campos HTML são fragmentos sanitizados, não texto bruto; todos os demais escapados. Nos painéis de diagnóstico, indique total pendente e motivo em vez de inventar. Use o atributo `data-recommended` no botão escolhido, classe `recommended` no card/painel e selo textual nos três, ou nenhum. IDs/links únicos. Use «Favoritar» para selecionar passeios conforme B.4. Para mapas, use o iframe e tabela da seção 12; escolha Google ou OSM válido, links para ambos quando disponíveis. Se necessário, dois links externos de provedor substituem o seletor interativo. Clima: preencha `MODO_CLIMA_n` com `forecast`, `climatology` ou `pending`. Use `.day` por data com condição, mínima/máxima, chance de chuva quando verificada, dicas e fonte. Use selo `.wx-badge` para identificar médias históricas ou dados pendentes. Para chuva, use `.wx-rain` e as regras da seção 10. O histórico mostra frequência observada para o período, com amostra e fonte. Barra de custos: B.4, valores em centavos. Galeria: figure/img/figcaption de B.3. Use links externos em nova aba desde a escrita. O script é opcional para leitura, não para acesso aos dados. Não inclua exemplos sintéticos na entrega.
 
 ```html
 <!doctype html>
@@ -1015,15 +1037,16 @@ html[data-theme=dark]{--control-glass:#203b40dc;--control-highlight:#ffffff26}
 @media print { :is(#opcoes,#tabs) { display:none!important; } }
 .wx-rain{margin:.45rem 0 0;color:inherit;font-size:.83rem;line-height:1.35}
 .wx-rain strong{font-weight:750}
-.pdf-choice:not([hidden]){display:flex;align-items:center;gap:.4rem;min-height:44px;font-size:.9rem;font-weight:650}
-.pdf-choice input{accent-color:var(--brand)}
+.favorite-choice:not([hidden]){display:flex;align-items:center;gap:.4rem;min-height:44px;font-size:.9rem;font-weight:650}
+.favorite-choice input{accent-color:var(--brand)}
 .pdf-guide{font-size:.86rem;color:var(--muted)}
 .pdf-no-selection{display:none}
 @media print{
-  [data-pdf-experience]:not(.pdf-selected),.pdf-choice,.pdf-guide,.filterbar,.filter-empty{display:none!important}
+  [data-pdf-experience]:not(.pdf-selected),.favorite-choice,.pdf-guide,.filterbar,.filter-empty{display:none!important}
   .experience.pdf-selected[hidden]{display:block!important}
   .pdf-no-selection:not([hidden]){display:block}
 }
+@media screen and (min-width:900px){.trip .wx{margin-inline:auto}}
 </style></head><body>
 <header><p>Planeja Trip · Guia personalizado</p><h1>{{TITULO}}</h1><p>{{PERIODO_VIAJANTES_ORCAMENTO}}</p><p>Pesquisa: {{DATA_HORA_FUSO}}</p>{{BANNER_TURISTICO_DESTINO_EM_BASE64_COM_CREDITOS}}</header>
 <div class="tools" id="tools" hidden><label for="theme">Tema</label> <select id="theme"><option value="light" selected>Claro</option><option value="auto">Automático</option><option value="dark">Escuro</option></select> <button id="print" type="button">Imprimir PDF</button></div>
@@ -1034,11 +1057,11 @@ html[data-theme=dark]{--control-glass:#203b40dc;--control-highlight:#ffffff26}
 <nav id="tabs" class="tabs" aria-label="Opções de viagem" hidden><!-- REPETIR BOTÃO n=1..4 --><button type="button" id="tab-{{n}}" data-trip="{{n}}" data-budget="{{ESTADO_BUDGET_n}}" aria-controls="viagem-{{n}}"><span class="tab-copy"><span class="tab-name"><span class="tab-mark" aria-hidden="true">★</span>{{NOME_n}}</span><span class="tab-price">{{TOTAL_n}}</span></span><small class="tab-status"><span class="tab-recommendation">Recomendado · </span>{{STATUS_ORCAMENTO_n}} · {{SALDO_OU_EXCEDENTE_n}}</small></button></nav>
 <noscript><p>Todos os roteiros estão disponíveis em sequência.</p></noscript>
 <!-- REPETIR PAINEL n=1..4 -->
-<article class="trip" id="viagem-{{n}}" aria-labelledby="titulo-{{n}}"><h2 id="titulo-{{n}}">{{NOME_n}}</h2>{{FAIXA_RECOMENDACAO_DETALHADA_n}}<p>{{RESUMO_PRINCIPAIS_VANTAGENS_LIMITACOES_n}}</p><nav aria-label="Seções desta viagem"><a href="#v{{n}}-hotel">Estadia</a><a href="#v{{n}}-budget">Custos</a><a href="#v{{n}}-mapa">Mapa</a><a href="#v{{n}}-dias">Roteiro</a><a href="#v{{n}}-clima">Clima</a><a href="#v{{n}}-seg">Segurança</a></nav>
+<article class="trip" id="viagem-{{n}}" aria-labelledby="titulo-{{n}}"><section id="v{{n}}-resumo"><h2 id="titulo-{{n}}">{{NOME_n}}</h2>{{FAIXA_RECOMENDACAO_DETALHADA_n}}<p>{{RESUMO_PRINCIPAIS_VANTAGENS_LIMITACOES_n}}</p></section><nav aria-label="Seções desta viagem"><a href="#v{{n}}-hotel">Estadia</a><a href="#v{{n}}-budget">Custos</a><a href="#v{{n}}-mapa">Mapa</a><a href="#v{{n}}-dias">Roteiro</a><a href="#v{{n}}-clima">Clima</a><a href="#v{{n}}-seg">Segurança</a></nav>
 <section id="v{{n}}-budget" class="card budget-panel" data-budget="{{ESTADO_BUDGET_n}}"><h3>💰 Orçamento completo</h3><p class="money">{{TOTAL_n}}</p><p class="budget-signal">{{STATUS_ORCAMENTO_n}} · {{SALDO_OU_EXCEDENTE_n}}</p>{{ORCAMENTO_E_EXPLICACAO_SE_ACIMA_n}}{{DISTRIBUICAO_ORCAMENTO_n}}</section>
 <section id="v{{n}}-hotel"><h3>🏨 Hospedagem</h3>{{HOTEL_FOTOS_LOCALIZACAO_COTACAO_ALTERNATIVAS_n}}{{CTA_VER_FOTOS_HOSPEDAGEM_n}}<div class="gallery" id="gallery-{{n}}">{{GALERIA_HOTEL_n}}</div><p>{{COBERTURA_FOTOGRAFICA_n}}</p></section>
 <section><h3>Ida e volta</h3>{{LOGISTICA_IDA_VOLTA_n}}</section><section id="v{{n}}-mapa"><h3>🗺️ Mapa e proximidade</h3>{{CARTOGRAFIA_REGIONAL_REAL_OU_AVISO_n}}{{CARTOGRAFIA_LOCAL_REAL_OU_AVISO_n}}<h4>Legenda e deslocamentos</h4>{{LEGENDA_E_TABELA_DISTANCIAS_LINKS_n}}</section>
-<section id="v{{n}}-dias"><h3>📅 Roteiro diário</h3>{{ROTEIRO_DIA_A_DIA_n}}<h3>Passeios, gastronomia e rolês</h3><p class="pdf-guide" hidden>Marque os passeios que quer incluir no PDF. A impressão preserva as demais informações do roteiro e a cotação original.</p><p class="pdf-no-selection" hidden>Nenhum passeio selecionado para este PDF.</p>{{CATALOGO_AMPLIADO_n}}</section>
+<section id="v{{n}}-dias"><h3>📅 Roteiro diário</h3>{{ROTEIRO_DIA_A_DIA_n}}<h3>Passeios, gastronomia e rolês</h3><p class="pdf-guide" hidden>Favorite os passeios que quer levar no PDF. A impressão preserva as demais informações do roteiro e a cotação original.</p><p class="pdf-no-selection" hidden>Nenhum passeio favoritado para este PDF.</p>{{CATALOGO_AMPLIADO_n}}</section>
 <section id="v{{n}}-clima"><h3>🌤️ Clima e preparo</h3><div class="wx" data-wx-mode="{{MODO_CLIMA_n}}"><h4>{{MODO_CLIMA_E_DESTINO_n}}</h4><div class="wx-days">{{CARTOES_CLIMATICOS_n}}</div><p>{{FONTES_CLIMA_n}}</p></div>{{CLIMA_ROUPAS_ALERTAS_n}}</section>
 <section id="v{{n}}-seg"><h3>🛡️ Segurança e bem-estar</h3>{{DOSSIE_SEGURANCA_BEM_ESTAR_n}}</section><section><h3>Checklist e contratação</h3>{{CHECKLIST_INTERATIVO_n}}{{LINKS_EXTERNOS_BOOKING_MAPS_PASSAGENS_n}}</section><section><h3>Fontes e cobertura</h3>{{FONTES_IMAGENS_LICENCAS_CREDITOS_n}}</section><a href="#comparar">Voltar ao comparativo</a></article>
 </main><footer class="project-footer">
@@ -1047,10 +1070,29 @@ html[data-theme=dark]{--control-glass:#203b40dc;--control-highlight:#ffffff26}
 </footer>
 <dialog id="viewer" aria-label="Galeria ampliada"><div><button id="prev" type="button">Anterior</button> <span id="count" aria-live="polite"></span> <button id="next" type="button">Próxima</button> <button id="zoom" type="button">Ampliar</button> <button id="close" type="button">Fechar</button></div><img id="large" alt=""><p id="caption"></p></dialog>
 <script>
-(function(){const $=id=>document.getElementById(id),tabs=Array.from(document.querySelectorAll('[data-trip]')),panels=Array.from(document.querySelectorAll('.trip'));function activate(id,focus){tabs.forEach(b=>{const on=b.dataset.trip===id;b.setAttribute('aria-selected',String(on));b.tabIndex=on?0:-1;if(on&&focus)b.focus()});panels.forEach(p=>p.hidden=p.id!=='viagem-'+id)}if(tabs.length===4&&panels.length===4){$('tabs').hidden=false;$('tabs').setAttribute('role','tablist');tabs.forEach(b=>{b.setAttribute('role','tab');b.onclick=()=>activate(b.dataset.trip,true);b.onkeydown=e=>{let i=tabs.indexOf(b),j=e.key==='ArrowRight'||e.key==='ArrowDown'?(i+1)%4:e.key==='ArrowLeft'||e.key==='ArrowUp'?(i+3)%4:e.key==='Home'?0:e.key==='End'?3:-1;if(j>=0){e.preventDefault();activate(tabs[j].dataset.trip,true)}}});panels.forEach(p=>{p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby','tab-'+p.id.split('-').pop())});document.querySelectorAll('[data-open]').forEach(a=>a.onclick=()=>activate(a.dataset.open,false));const rec=tabs.find(b=>b.hasAttribute('data-recommended'));activate((rec||tabs[0]).dataset.trip,false)}$('tools').hidden=false;$('theme').onchange=e=>{if(e.target.value==='auto')delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=e.target.value};$('print').onclick=()=>window.print();
+(function(){const $=id=>document.getElementById(id),tabs=Array.from(document.querySelectorAll('[data-trip]')),panels=Array.from(document.querySelectorAll('.trip'));function activate(id,focus){tabs.forEach(b=>{const on=b.dataset.trip===id;b.setAttribute('aria-selected',String(on));b.tabIndex=on?0:-1;if(on&&focus)b.focus()});panels.forEach(p=>p.hidden=p.id!=='viagem-'+id)}
+  function tripFromHash() {
+    const match = location.hash.match(/^#(?:v([1-4])-|viagem-([1-4])$)/);
+    return match?.[1] || match?.[2];
+  }
+  function openTripSummary(id) {
+    activate(id, true);
+    const summary = document.getElementById(`v${id}-resumo`);
+    if (!summary) return;
+    const hash = `#${summary.id}`;
+    if (location.hash === hash) summary.scrollIntoView();
+    else location.hash = hash;
+  }
+  function openTripFromHash() {
+    const id = tripFromHash();
+    if (!id) return;
+    activate(id);
+    document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  }
+if(tabs.length===4&&panels.length===4){$('tabs').hidden=false;$('tabs').setAttribute('role','tablist');tabs.forEach(b=>{b.setAttribute('role','tab');b.onclick=()=>openTripSummary(b.dataset.trip);b.onkeydown=e=>{let i=tabs.indexOf(b),j=e.key==='ArrowRight'||e.key==='ArrowDown'?(i+1)%4:e.key==='ArrowLeft'||e.key==='ArrowUp'?(i+3)%4:e.key==='Home'?0:e.key==='End'?3:-1;if(j>=0){e.preventDefault();activate(tabs[j].dataset.trip,true)}}});panels.forEach(p=>{p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby','tab-'+p.id.split('-').pop())});document.querySelectorAll('[data-open]').forEach(a=>a.onclick=()=>activate(a.dataset.open,false));const rec=tabs.find(b=>b.hasAttribute('data-recommended'));activate(tripFromHash() || (rec||tabs[0]).dataset.trip,false);if(tripFromHash())openTripFromHash();window.addEventListener('hashchange',openTripFromHash);}$('tools').hidden=false;$('theme').onchange=e=>{if(e.target.value==='auto')delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=e.target.value};$('print').onclick=()=>window.print();
   function syncPdfExperiences() {
     for (const trip of panels) {
-      const choices = Array.from(trip.querySelectorAll('input[data-pdf-select]'));
+      const choices = Array.from(trip.querySelectorAll('input[data-favorite]'));
       const selected = new Set(choices.filter(choice => choice.checked).map(choice =>
         choice.closest('[data-pdf-experience]')?.dataset.pdfExperience
       ).filter(Boolean));
@@ -1061,7 +1103,7 @@ html[data-theme=dark]{--control-glass:#203b40dc;--control-highlight:#ffffff26}
       if (empty) empty.hidden = !choices.length || selected.size > 0;
     }
   }
-  document.querySelectorAll('.pdf-choice,.pdf-guide').forEach(control => { control.hidden = false; });
+  document.querySelectorAll('.favorite-choice,.pdf-guide').forEach(control => { control.hidden = false; });
   syncPdfExperiences();
   window.addEventListener('beforeprint', syncPdfExperiences);
 const d=$('viewer'),large=$('large');if(!d||!d.showModal)return;let imgs=[],i=0,opener=null,x=0;const valid=im=>/^data:image\/(jpeg|png|webp|gif);base64,|^https:\/\//i.test(im.getAttribute('src')||'');function show(){const im=imgs[i];large.src=im.src;large.alt=im.alt;large.classList.remove('zoom');$('zoom').textContent='Ampliar';$('caption').textContent=im.closest('figure')?.querySelector('figcaption')?.textContent||im.alt;$('count').textContent=(i+1)+' / '+imgs.length;$('prev').disabled=$('next').disabled=imgs.length<2}function open(g,im,t){imgs=Array.from(g.querySelectorAll('img')).filter(valid);if(!imgs.length)return false;i=Math.max(0,imgs.indexOf(im));opener=t;show();d.showModal();$('close').focus();return true}document.querySelectorAll('.gallery img').forEach(im=>{if(!valid(im)||im.closest('button,a'))return;const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Ampliar '+im.alt);im.before(b);b.append(im);b.onclick=()=>open(im.closest('.gallery'),im,b)});document.querySelectorAll('[data-gallery-open]').forEach(a=>a.onclick=e=>{const g=$(a.dataset.galleryOpen);if(g&&open(g,null,a))e.preventDefault()});function move(n){if(imgs.length){i=(i+n+imgs.length)%imgs.length;show()}}$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);$('zoom').onclick=()=>{$('zoom').textContent=large.classList.toggle('zoom')?'Reduzir':'Ampliar'};$('close').onclick=()=>d.close();d.onclose=()=>opener?.focus();d.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();move(e.key==='ArrowLeft'?-1:1)}};d.addEventListener('touchstart',e=>x=e.changedTouches[0].clientX,{passive:true});d.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-x;if(Math.abs(dx)>60&&!large.classList.contains('zoom'))move(dx<0?1:-1)},{passive:true})})();

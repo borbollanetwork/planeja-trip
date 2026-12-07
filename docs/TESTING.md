@@ -31,3 +31,10 @@
 - Teste sites de reserva bloqueados, conexão condicional, bilhete com taxas e datas fora da janela de previsão. Assegure rótulos de evidência, links de busca quando aplicáveis e totais sem dupla contagem.
 - Simule uma fonte inacessível e uma imagem omitida. Confira um único comentário HTML antes de `</body>`, com seção, lacuna e motivo de cada item. As pendências que afetam o roteiro também devem aparecer no conteúdo visível.
 - Teste entrega sem ferramenta de arquivo ou com limite de resposta. Valide se o agente usa o Compacto e preserva os quatro painéis legíveis sem JavaScript, o banner offline e os créditos. Quando faltar pesquisa, confira se o guia indica pendências na seção correspondente.
+
+## Pesquisa local complementar
+
+- Com fontes sintéticas em HTML com JSON-LD, CSV e JSON aberto, confira se os locais são consolidados sem unir filiais distintas e com divergências preservadas por fonte.
+- Confira que blocos JSON-LD inválidos indicam cobertura parcial, coordenadas inválidas ficam vazias, links privados ou executáveis não saem no resultado e fórmulas em campos CSV são neutralizadas.
+- Confirme que a coleta de dados estruturados fica local, que uma saída existente não é substituída e que os Anexos A, B e C permanecem idênticos ao estado anterior.
+- Simule um agente sem execução local e outro com Search, Flights e Hotels disponíveis. Confira o procedimento equivalente no TripMobile, a confirmação em fonte primária e a comparação de alternativas sem somar opções incompatíveis.

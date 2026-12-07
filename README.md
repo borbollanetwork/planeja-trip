@@ -4,7 +4,7 @@
 
 # Planeja Trip
 
-**Uma conversa para planejar, um guia para levar e memórias boas para voltar pra casa.**
+**Uma conversa para planejar, um guia para levar e boas memórias na volta para casa.**
 
 [English](README.en.md) · [Instalação](#instalação) · [Documentação](#documentação)
 

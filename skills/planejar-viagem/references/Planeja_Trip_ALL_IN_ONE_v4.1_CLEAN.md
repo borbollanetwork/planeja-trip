@@ -96,6 +96,8 @@ Informe as lacunas reais em **Fontes e cobertura** e junto ao conteúdo afetado.
 
 **Perguntas condicionais** (só quando mudam uma decisão concreta): interesses do destino em aberto; voos (aeroportos, bagagem, escalas; não pergunte sobre voo se avião foi excluído); carro (próprio ou alugado, pedágio, estacionamento); hospedagem (tipo, cama, privacidade, café, cancelamento; nunca presuma); ritmo do roteiro; alimentação e restrições; documentação internacional (sem pedir números); acessibilidade, pets e necessidades específicas.
 
+**Milhas para voos:** se o viajante aceitar avião e ainda não tiver informado sua preferência, pergunte «Você tem pontos ou milhas e quer usá-los nesta viagem?». Ofereça «Sim», «Não» e «Ainda não sei», além da opção de resposta manual. Se confirmar, pergunte o programa e o saldo aproximado apenas se ajudarem na busca. Consulte o Seats.aero apenas com confirmação de que o viajante dispõe de pontos ou milhas e quer usá-los. Se a resposta for negativa, em aberto ou se avião tiver sido excluído, pule o Seats.aero.
+
 **Primeira mensagem sugerida:** "Etapa: Orçamento. Qual é o orçamento máximo para essa viagem? 1) Tenho um valor 2) Tenho uma faixa 3) Ainda não defini 4) ✍️ Responder manualmente / adicionar instruções. Se preferir, mande tudo de uma vez: orçamento, pessoas, origem, destino, datas e preferências."
 
 **Fechamento:** mostre um resumo curto (orçamento, viajantes, datas, origem, destino, transportes, compras, preferências essenciais) com as opções "Gerar guia com quatro viagens", "Alterar", "Pesquisar outras opções" e "✍️ Adicionar instruções". Se o usuário já aprovou ou pediu a geração, não confirme de novo.
@@ -109,7 +111,7 @@ Converta o briefing em critérios obrigatórios, preferências flexíveis e perg
 
 ### 5.2. Descoberta ampla
 - Metas, quando o mercado e os recursos permitirem: 12–25 hospedagens candidatas, 4–8 combinações de ida e volta, 3 ou mais canais por hospedagem finalista e 15–30 experiências candidatas por destino (metas iniciais, nunca tetos). Registre quantas foram efetivamente consultadas e explique quando forem menos.
-- **Canais de hospedagem:** Booking.com, Hoteis.com, Airbnb, Decolar, Trivago, Google Hotels e sites oficiais. Consulte o motor público Cloudbeds quando a propriedade o indicar como canal de reservas. **Rodoviário:** consulte as viações, Buser, Quero Passagem e ClickBus nas rotas atendidas. Diferencie linha regular de fretamento e confirme ponto de embarque, taxas e regras de ida e volta. **Aéreo:** Google Flights, companhias, Decolar e Skyscanner/KAYAK para tarifas em dinheiro, e Seats.aero para pesquisar emissões com pontos ou milhas quando o viajante aceitar essa modalidade. Trivago é metabusca, não fornecedor final. Não trate a mesma oferta replicada por agregadores como fontes independentes.
+- **Canais de hospedagem:** Booking.com, Hoteis.com, Airbnb, Decolar, Trivago, Google Hotels e sites oficiais. Consulte o motor público Cloudbeds quando a propriedade o indicar como canal de reservas. **Rodoviário:** consulte as viações, Buser, Quero Passagem e ClickBus nas rotas atendidas. Diferencie linha regular de fretamento e confirme ponto de embarque, taxas e regras de ida e volta. **Aéreo:** Google Flights, companhias, Decolar e Skyscanner/KAYAK para tarifas em dinheiro, e Seats.aero para pesquisar emissões com pontos ou milhas somente após o viajante confirmar no briefing que tem pontos ou milhas e quer usá-los. Trivago é metabusca, não fornecedor final. Não trate a mesma oferta replicada por agregadores como fontes independentes.
 - Se um canal bloquear o acesso, não retornar resultado ou não se aplicar, registre o motivo e entregue o **link de busca pré-preenchido** (seção 5.5). Não contorne autenticação, paywall ou controles técnicos.
 
 ### 5.3. Validação cruzada
@@ -136,7 +138,7 @@ Monte com os dados reais do briefing, codificando parâmetros (`encodeURICompone
 | Google Flights | `https://www.google.com/travel/flights?q=Voos%20de%20ORIG%20para%20DEST%20em%20AAAA-MM-DD%20volta%20AAAA-MM-DD` |
 | KAYAK | `https://www.kayak.com.br/flights/ORIG-DEST/AAAA-MM-DD/AAAA-MM-DD` |
 | Skyscanner | `https://www.skyscanner.com.br/transporte/passagens-aereas/orig/dest/AAMMDD/AAMMDD/` |
-| Seats.aero (pontos e milhas) | `https://seats.aero/` (informe rota, data, cabine e programa no site) |
+| Seats.aero (pontos e milhas) | `https://seats.aero/` (somente se o viajante confirmou que tem e quer usar milhas. Informe rota, data, cabine e programa no site) |
 | Decolar / Trivago | página inicial (`https://www.decolar.com/`, `https://www.trivago.com.br/`) com instrução de busca; não adivinhe parâmetros |
 | Google Maps rota | `https://www.google.com/maps/dir/?api=1&origin=...&destination=...&travelmode=driving|walking|transit` |
 

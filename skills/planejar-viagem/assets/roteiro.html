@@ -309,6 +309,13 @@ html[data-theme=dark] #bottom-nav {
   }
   .trip-weather .wx-days{column-gap:.65rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,calc((100% - 1.95rem) / 4)),1fr))}
 }
+.calendar-picker{width:fit-content;max-width:100%;margin:.6rem 0 0}
+.calendar-picker summary{display:list-item;min-height:44px;padding:.55rem .85rem;border:1px solid #ffffff80;border-radius:.75rem;background:#103e46;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.calendar-picker summary:focus-visible{outline:2px solid #b5f3ea;outline-offset:3px}
+.calendar-options{margin-top:.45rem;padding:.65rem .85rem;border-radius:.75rem;background:#103e46;color:#fff}
+.calendar-options ul{margin:.25rem 0 .6rem;padding-inline-start:1.25rem}
+.calendar-options a{display:inline-block;padding:.3rem .1rem;color:#b5f3ea}
+@media print{.calendar-picker{display:none!important}}
 </style>
 </head>
 <body>
@@ -323,7 +330,7 @@ html[data-theme=dark] #bottom-nav {
 <symbol id="wx-moon" viewBox="0 0 64 64"><path d="M40 10a22 22 0 1 0 14 34A18 18 0 0 1 40 10z" fill="#f3e6a6"/></symbol>
 </defs></svg>
 <div class="toolbar" id="premium-tools" hidden><label for="theme-select">Tema</label><select id="theme-select"><option value="light" selected>Claro</option><option value="auto">Automático</option><option value="dark">Escuro</option></select><button type="button" id="print-current">Imprimir PDF</button><button type="button" id="print-all">Imprimir todas em PDF</button><button type="button" id="reset-local">Limpar escolhas locais</button><span id="storage-status" class="muted" role="status"></span></div>
-<header class="hero"><p class="eyebrow">Planeja Trip • Guia personalizado</p><h1>{{TITULO}}</h1><p>{{PERIODO_VIAJANTES_ORCAMENTO}}</p><p class="muted">Pesquisa: {{DATA_HORA_FUSO}} · cotações válidas até revalidação</p>{{BANNER_TURISTICO_DESTINO_EM_BASE64_COM_CREDITOS}}</header>
+<header class="hero"><p class="eyebrow">Planeja Trip • Guia personalizado</p><h1>{{TITULO}}</h1><p>{{PERIODO_VIAJANTES_ORCAMENTO}}</p><p class="muted">Pesquisa: {{DATA_HORA_FUSO}} · cotações válidas até revalidação</p><details class="calendar-picker"><summary>Adicionar ao calendário</summary><div class="calendar-options">{{ATALHOS_CALENDARIO}}</div></details>{{BANNER_TURISTICO_DESTINO_EM_BASE64_COM_CREDITOS}}</header>
 <main>
 <section id="comparar" aria-labelledby="titulo-comparar"><h2 id="titulo-comparar"><span aria-hidden="true">🧭</span> Compare suas viagens</h2><div class="budget-context"><strong><span aria-hidden="true">💰</span> Seu orçamento</strong><p>{{TETO_E_ESCOPO_ORCAMENTO}}</p></div><div class="legend-status" aria-label="Legenda financeira"><span class="tag" data-budget="within">✅ Dentro do orçamento</span><span class="tag" data-budget="over">⚠️ Acima do orçamento</span><span class="tag" data-budget="risk">⚠️ Risco ou pendência</span><span class="tag" data-budget="none">ℹ️ Sem teto / sem cotação</span></div><p>{{RECOMENDACAO_E_MOTIVO_OU_DIAGNOSTICO}}</p><div class="grid">
 <article class="card budget-card" data-budget="{{ESTADO_BUDGET_1}}"><div class="compare-photo">{{MINIATURA_AUTORIZADA_1}}</div><h3>{{NOME_1}}</h3>{{SELO_RECOMENDACAO_1}}<p class="money">{{TOTAL_1}}</p><p>{{RESUMO_COMPARAVEL_1}}</p><div class="budget-signal"><strong>{{STATUS_ORCAMENTO_1}}</strong><span class="delta">{{SALDO_OU_EXCEDENTE_1}}</span><p>{{MOTIVO_FINANCEIRO_CURTO_1}}</p></div><a class="jump" href="#viagem-1" data-open="1">Ver roteiro completo</a></article>

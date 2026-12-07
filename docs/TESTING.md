@@ -10,6 +10,7 @@
 
 - Renderize quatro opções distintas em cada template. Confira IDs, links internos, marcadores resolvidos, seleção inicial recomendada ou primeira aba, navegação por teclado e botão de cada card.
 - Teste offline e sem JavaScript. As quatro viagens devem ficar legíveis sem scripts. Teste tema, galeria, impressão e larguras de 280, 390, 768, 1280 e 1920 px.
+- Com dados sintéticos, abra «Adicionar ao calendário» em largura móvel, confira o ICS com eventos em UTC e o link codificado do Google Agenda. Repita sem JavaScript e verifique se o controle fica fora da impressão.
 - Confira se capa, área principal, barra de controles e rodapé ocupam a largura do desktop a partir de 900 px. Verifique o vidro nos menus e a alternativa sólida na impressão e com transparência reduzida.
 - Com o sistema em tema escuro, abra os dois guias sem preferências salvas e confirme o tema Claro, inclusive sem JavaScript. Teste Escuro e Automático e confirme que limpar escolhas no Premium volta ao Claro.
 - Confira os totais abaixo dos nomes nas abas e os ícones com rótulos no menu flutuante do Premium. Teste seleção por teclado, clique no valor levando ao resumo da própria aba e encaixe em tela estreita.

@@ -121,8 +121,15 @@ html[data-theme=dark]{--control-glass:#203b40dc;--control-highlight:#ffffff26}
   }
   .trip-weather .wx-days{column-gap:.65rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,calc((100% - 1.95rem) / 4)),1fr))}
 }
+.calendar-picker{width:fit-content;max-width:100%;margin:.6rem 0 0}
+.calendar-picker summary{display:list-item;min-height:44px;padding:.55rem .85rem;border:1px solid #ffffff80;border-radius:.75rem;background:#103e46;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.calendar-picker summary:focus-visible{outline:2px solid #b5f3ea;outline-offset:3px}
+.calendar-options{margin-top:.45rem;padding:.65rem .85rem;border-radius:.75rem;background:#103e46;color:#fff}
+.calendar-options ul{margin:.25rem 0 .6rem;padding-inline-start:1.25rem}
+.calendar-options a{display:inline-block;padding:.3rem .1rem;color:#b5f3ea}
+@media print{.calendar-picker{display:none!important}}
 </style></head><body>
-<header><p>Planeja Trip · Guia personalizado</p><h1>{{TITULO}}</h1><p>{{PERIODO_VIAJANTES_ORCAMENTO}}</p><p>Pesquisa: {{DATA_HORA_FUSO}}</p>{{BANNER_TURISTICO_DESTINO_EM_BASE64_COM_CREDITOS}}</header>
+<header><p>Planeja Trip · Guia personalizado</p><h1>{{TITULO}}</h1><p>{{PERIODO_VIAJANTES_ORCAMENTO}}</p><p>Pesquisa: {{DATA_HORA_FUSO}}</p><details class="calendar-picker"><summary>Adicionar ao calendário</summary><div class="calendar-options">{{ATALHOS_CALENDARIO}}</div></details>{{BANNER_TURISTICO_DESTINO_EM_BASE64_COM_CREDITOS}}</header>
 <div class="tools" id="tools" hidden><label for="theme">Tema</label> <select id="theme"><option value="light" selected>Claro</option><option value="auto">Automático</option><option value="dark">Escuro</option></select> <button id="print" type="button">Imprimir PDF</button></div>
 <main><section id="comparar"><h2>Compare as quatro viagens</h2><p>{{RECOMENDACAO_E_MOTIVO_OU_DIAGNOSTICO}}</p><p>{{TETO_E_ESCOPO_ORCAMENTO}}</p><div class="grid">
 <!-- REPETIR CARD n=1..4 -->

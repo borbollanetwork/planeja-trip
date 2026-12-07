@@ -39,3 +39,5 @@
 - Confira que blocos JSON-LD inválidos indicam cobertura parcial, coordenadas inválidas ficam vazias, links privados ou executáveis não saem no resultado e fórmulas em campos CSV são neutralizadas.
 - Confirme que a coleta de dados estruturados fica local, que uma saída existente não é substituída e que os Anexos A, B e C permanecem idênticos ao estado anterior.
 - Simule um agente sem execução local e outro com Search, Flights e Hotels disponíveis. Confira o procedimento equivalente no TripMobile, a confirmação em fonte primária e a comparação de alternativas sem somar opções incompatíveis.
+
+- Simule uma opção em milhas do Seats.aero exibida em cache. Confira se pontos e taxas aparecem separados e se a disponibilidade fica pendente até confirmação pelo programa emissor.

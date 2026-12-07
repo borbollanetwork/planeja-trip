@@ -109,10 +109,11 @@ Converta o briefing em critérios obrigatórios, preferências flexíveis e perg
 
 ### 5.2. Descoberta ampla
 - Metas, quando o mercado e os recursos permitirem: 12–25 hospedagens candidatas, 4–8 combinações de ida e volta, 3 ou mais canais por hospedagem finalista e 15–30 experiências candidatas por destino (metas iniciais, nunca tetos). Registre quantas foram efetivamente consultadas e explique quando forem menos.
-- **Canais de hospedagem:** Booking.com, Hoteis.com, Airbnb, Decolar, Trivago, Google Hotels e sites oficiais. Consulte o motor público Cloudbeds quando a propriedade o indicar como canal de reservas. **Rodoviário:** consulte as viações, Buser, Quero Passagem e ClickBus nas rotas atendidas. Diferencie linha regular de fretamento e confirme ponto de embarque, taxas e regras de ida e volta. **Aéreo:** Google Flights, companhias, Decolar, Skyscanner/KAYAK. Trivago é metabusca, não fornecedor final. Não trate a mesma oferta replicada por agregadores como fontes independentes.
+- **Canais de hospedagem:** Booking.com, Hoteis.com, Airbnb, Decolar, Trivago, Google Hotels e sites oficiais. Consulte o motor público Cloudbeds quando a propriedade o indicar como canal de reservas. **Rodoviário:** consulte as viações, Buser, Quero Passagem e ClickBus nas rotas atendidas. Diferencie linha regular de fretamento e confirme ponto de embarque, taxas e regras de ida e volta. **Aéreo:** Google Flights, companhias, Decolar e Skyscanner/KAYAK para tarifas em dinheiro, e Seats.aero para pesquisar emissões com pontos ou milhas quando o viajante aceitar essa modalidade. Trivago é metabusca, não fornecedor final. Não trate a mesma oferta replicada por agregadores como fontes independentes.
 - Se um canal bloquear o acesso, não retornar resultado ou não se aplicar, registre o motivo e entregue o **link de busca pré-preenchido** (seção 5.5). Não contorne autenticação, paywall ou controles técnicos.
 
 ### 5.3. Validação cruzada
+- Para emissões em pontos ou milhas encontradas no Seats.aero, registre programa emissor, companhia operadora, cabine, datas, quantidade de assentos, pontos e taxas em dinheiro separadamente, por pessoa e por grupo quando verificados. Confirme a disponibilidade e o custo no programa emissor antes de classificar a opção como disponível. Se só houver resultado em cache ou a confirmação estiver bloqueada, rotule como oportunidade pendente. A ausência de resultados no Seats.aero não comprova que a emissão esteja indisponível.
 - Confirme fatos críticos em duas fontes independentes quando possível, priorizando a fonte primária.
 - Passagens: aeroportos, horários, bagagem, conexões, taxas, operador e total do grupo.
 - Hospedagem: datas exatas, ocupação, cama, café, impostos, limpeza, cancelamento e total da estadia. Diária genérica não é cotação.
@@ -135,6 +136,7 @@ Monte com os dados reais do briefing, codificando parâmetros (`encodeURICompone
 | Google Flights | `https://www.google.com/travel/flights?q=Voos%20de%20ORIG%20para%20DEST%20em%20AAAA-MM-DD%20volta%20AAAA-MM-DD` |
 | KAYAK | `https://www.kayak.com.br/flights/ORIG-DEST/AAAA-MM-DD/AAAA-MM-DD` |
 | Skyscanner | `https://www.skyscanner.com.br/transporte/passagens-aereas/orig/dest/AAMMDD/AAMMDD/` |
+| Seats.aero (pontos e milhas) | `https://seats.aero/` (informe rota, data, cabine e programa no site) |
 | Decolar / Trivago | página inicial (`https://www.decolar.com/`, `https://www.trivago.com.br/`) com instrução de busca; não adivinhe parâmetros |
 | Google Maps rota | `https://www.google.com/maps/dir/?api=1&origin=...&destination=...&travelmode=driving|walking|transit` |
 

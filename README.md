@@ -25,7 +25,7 @@ A skill apresenta links para consulta e contratação. O viajante decide, reserv
 
 Clone este repositório e copie a pasta inteira `skills/planejar-viagem` para o diretório de skills do seu agente. No Codex, `~/.agents/skills/` é uma opção. Preserve `assets/` e `references/` ao lado de `SKILL.md`.
 
-Para usar sem instalação, entregue ao agente o [Markdown autossuficiente v4.1](Mobile/all-in-one.md). Ele inclui os templates Premium e Compacto e adapta a entrega aos recursos disponíveis.
+Para usar sem instalação, entregue ao agente o [TripMobile.md](Mobile/TripMobile.md), o Markdown autossuficiente v4.1. Ele inclui os templates Premium e Compacto e adapta a entrega aos recursos disponíveis.
 
 Exemplo de briefing: “Planeje um bate-volta para três pessoas, saindo de uma estação pública, só de trem e a pé, com teto de R$ 600 para o grupo.”
 
@@ -33,7 +33,7 @@ Exemplo de briefing: “Planeje um bate-volta para três pessoas, saindo de uma 
 
 > **Agente recomendado:** para a melhor experiência com o Planeja Trip, use o **Gemini**. O **Claude** é a alternativa recomendada.
 
-1. Abra o [All-in-One.md](Mobile/all-in-one.md) pelo navegador do celular e baixe o arquivo.
+1. Abra o [TripMobile.md](Mobile/TripMobile.md) pelo navegador do celular e baixe o arquivo.
 2. Em uma nova conversa no app ou site do Gemini ou Claude, anexe o Markdown. Se o envio de arquivo estiver indisponível, copie e cole o conteúdo integral.
 3. Peça para usar o arquivo para planejar sua viagem. Responda ao briefing ou informe de uma vez o orçamento, a origem, o destino, as datas e as preferências.
 4. Abra o guia HTML entregue no navegador do celular. Se o agente devolver o código, salve-o em um editor de texto no celular com a extensão `.html` e abra o arquivo.

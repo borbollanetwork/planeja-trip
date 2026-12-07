@@ -22,7 +22,8 @@
 - Teste briefing para três viajantes, com orçamento primeiro, destino em aberto e apenas trem e caminhada. Nenhum plano B deve incluir modos excluídos.
 - Teste a auditoria com um marcador malformado (`{{NOME_1}`), um atributo com marcador (`href="{{LINK_ROTA_MAPS_1}"`) e um painel só com cabeçalhos. Os três devem bloquear a entrega.
 - Teste com e sem teto. Se só houver duas opções viáveis, o guia deve ter duas abas de roteiro e duas de diagnóstico. Nenhuma opção elegível deve produzir selo de recomendação.
-- Teste hospedagens em bairros diferentes e um bate-volta sem pernoite. Confira se cada aba usa a base certa, mostra endereços públicos de hospitais ou prontos-socorros offline e sinaliza atendimento de urgência pendente de confirmação.
+- Teste um roteiro com dois municípios. Confira se o diretório lista hospitais, UPAs e prontos-socorros dos dois, apresenta endereços offline, reúne os serviços do mesmo estabelecimento e sinaliza categorias ou fontes inacessíveis.
+- Teste contatos de um guia e de uma agência local. Confira se os canais comerciais públicos, passeios e fontes aparecem em **Como contratar**, e se a falta de um canal verificado fica registrada como pendência.
 - Teste uma trilha com restrição de acesso e duas opções para comer com preços distintos. Confira a condição de acesso e as fontes da recomendação e do custo, com apenas as refeições escolhidas no total.
 - Teste sites de reserva bloqueados, conexão condicional, bilhete com taxas e datas fora da janela de previsão. Assegure rótulos de evidência, links de busca quando aplicáveis e totais sem dupla contagem.
 - Simule uma fonte inacessível e uma imagem omitida. Confira um único comentário HTML antes de `</body>`, com seção, lacuna e motivo de cada item. As pendências que afetam o roteiro também devem aparecer no conteúdo visível.

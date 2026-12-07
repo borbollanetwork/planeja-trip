@@ -10,4 +10,4 @@ See [agent instructions](AGENTS.md), [privacy](docs/PRIVACY.md), [testing](docs/
 
 ## Credits
 
-Thanks to [Eric Paulo](https://github.com/eep0x10) for starting the project and giving permission to build on it.
+[Eric Paulo](https://github.com/eep0x10) started the project and gave permission to build on it. Renato D’Aquino developed the v4.1 update.

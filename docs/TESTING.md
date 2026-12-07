@@ -9,6 +9,7 @@
 
 - Renderize quatro opções distintas em cada template. Confira IDs, links internos, marcadores resolvidos, seleção inicial recomendada ou primeira aba, navegação por teclado e botão de cada card.
 - Teste offline e sem JavaScript. As quatro viagens devem ficar legíveis sem scripts. Teste tema, galeria, impressão e larguras de 280, 390, 768, 1280 e 1920 px.
+- Em ambos os templates, confira se a miniatura de 90 × 30 px e os créditos do rodapé aparecem offline, sem JavaScript e na impressão. Em tela estreita, o texto deve quebrar sem rolagem lateral.
 - No Premium, confira persistência e limpeza local, filtro de favoritos, checklist, simulador e impressão da aba ativa. Quando disponível em ambos os provedores, teste o seletor de mapas. Offline, a legenda e as rotas documentadas devem continuar legíveis.
 
 ## Comportamento da skill

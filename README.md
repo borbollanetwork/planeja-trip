@@ -40,4 +40,4 @@ Não há serviço hospedado, integração obrigatória, credencial de instalaç�
 
 ## Créditos
 
-Agradecimentos a [Eric Paulo](https://github.com/eep0x10) pela iniciativa original do projeto e por autorizar esta evolução.
+[Eric Paulo](https://github.com/eep0x10) iniciou o projeto e autorizou sua evolução. Renato D’Aquino desenvolveu a atualização v4.1.

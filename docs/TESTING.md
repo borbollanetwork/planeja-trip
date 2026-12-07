@@ -10,6 +10,7 @@
 
 - Renderize quatro opções distintas em cada template. Confira IDs, links internos, marcadores resolvidos, seleção inicial recomendada ou primeira aba, navegação por teclado e botão de cada card.
 - Teste offline e sem JavaScript. As quatro viagens devem ficar legíveis sem scripts. Teste tema, galeria, impressão e larguras de 280, 390, 768, 1280 e 1920 px.
+- Confira se capa, área principal, barra de controles e rodapé ocupam a largura do desktop a partir de 900 px. Verifique o vidro nos menus e a alternativa sólida na impressão e com transparência reduzida.
 - Confira se o painel de clima usa cartões diários compactos e mantém os alertas legíveis no celular e na impressão.
 - Em ambos os templates, confira se o banner cobre todo o rodapé e se os créditos sobrepostos ficam legíveis offline, sem JavaScript e na impressão. Em tela estreita, o texto deve quebrar sem rolagem lateral. Confira a abertura do guia sem o link «Ir ao comparativo».
 - No Premium, confira persistência e limpeza local, filtro de favoritos, checklist, simulador e impressão da aba ativa. Quando disponível em ambos os provedores, teste o seletor de mapas. Offline, a legenda e as rotas documentadas devem continuar legíveis.
@@ -21,4 +22,4 @@
 - Teste hospedagens em bairros diferentes e um bate-volta sem pernoite. Confira se cada aba usa a base certa, mostra endereços públicos de hospitais ou prontos-socorros offline e sinaliza atendimento de urgência pendente de confirmação.
 - Teste uma trilha com restrição de acesso e duas opções para comer com preços distintos. Confira a condição de acesso e as fontes da recomendação e do custo, com apenas as refeições escolhidas no total.
 - Teste sites de reserva bloqueados, conexão condicional, bilhete com taxas e datas fora da janela de previsão. Assegure rótulos de evidência, links de busca quando aplicáveis e totais sem dupla contagem.
-- Teste entrega sem ferramenta de arquivo. O agente deve retornar HTML Compacto completo quando a plataforma permitir.
+- Teste entrega sem ferramenta de arquivo ou com limite de resposta. Valide se o agente usa o Compacto e preserva os quatro painéis legíveis sem JavaScript, o banner offline e os créditos. Quando faltar pesquisa, confira se o guia indica pendências na seção correspondente.

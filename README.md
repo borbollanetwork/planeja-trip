@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="docs/assets/planeja-trip-banner.webp" alt="Planeja Trip, com trem na costa, vila entre montanhas, mochila, mapa e avião no céu" width="100%">
-
-# Planeja Trip
+# <img src="docs/assets/planeja-trip-banner.webp" alt="Planeja Trip, com trem na costa, vila entre montanhas, mochila, mapa e avião no céu" width="100%">
 
 **Uma conversa para planejar, um guia para levar e boas memórias na volta para casa.**
 

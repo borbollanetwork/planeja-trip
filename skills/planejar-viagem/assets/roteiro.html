@@ -118,7 +118,7 @@ html[data-theme=light] body{background:radial-gradient(60rem 40rem at 10% -10%,#
 @media screen and (min-width:900px){
   .toolbar,.hero,main,.project-footer{width:100%;max-width:none;margin-inline:0}
   .toolbar,.hero,.project-footer{border-radius:0}
-  main{--guide-inset:clamp(1rem,1.8vw,2rem);padding-inline:var(--guide-inset)}
+  main{padding-inline:clamp(1rem,1.8vw,2rem)}
   .toolbar{padding-inline:clamp(1rem,1.8vw,2rem);margin-top:0}
 }
 :is(#opcoes,#tabs) {
@@ -296,17 +296,7 @@ html[data-theme=dark] #bottom-nav {
 }
 .trip .wx{margin-inline:auto}
 @media screen and (min-width:900px){
-  .trip{--trip-inset:clamp(14px,2.5vw,24px);--trip-edge:1px;padding-inline:var(--trip-inset);border-inline-width:var(--trip-edge)}
-  .trip.recommended{--trip-edge:2px}
-  .trip-weather>.card{--weather-card-inset:20px;--weather-card-edge:1px;padding-inline:var(--weather-card-inset);border-inline-width:var(--weather-card-edge)}
-  .trip .trip-weather .wx{
-    --weather-bleed:calc(var(--guide-inset) + var(--trip-inset) + var(--trip-edge) + var(--weather-card-inset,0px) + var(--weather-card-edge,0px));
-    width:auto;
-    max-width:none;
-    margin-inline:calc(-1 * var(--weather-bleed));
-    border-radius:0;
-    padding-inline:clamp(.85rem,1.65vw,1.75rem);
-  }
+  .trip .trip-weather .wx{width:100%;max-width:none;padding-inline:clamp(.85rem,1.65vw,1.75rem)}
   .trip-weather .wx-days{column-gap:.65rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,calc((100% - 1.95rem) / 4)),1fr))}
 }
 .calendar-picker{width:fit-content;max-width:100%;margin:.6rem 0 0}

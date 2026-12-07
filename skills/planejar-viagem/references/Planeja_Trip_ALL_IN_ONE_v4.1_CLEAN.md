@@ -198,7 +198,7 @@ As seis etapas são frentes de investigação, não limite de chamadas; podem se
 
 ## 10. WEATHER — painel climático compacto
 
-Cada aba tem, na seção **Clima e preparo**, o componente `.wx` (Anexo A ou equivalente compacto C): fundo discreto, título com cidade e período, e um cartão compacto por dia da viagem com data, ícone quando disponível, condição em texto e temperaturas mínima e máxima. Use tipografia moderada e espaçamento curto. No celular, mantenha o painel centralizado e dentro das margens do guia. A partir de 900 px, use toda a largura da página, com até quatro cartões por linha e espaçamento interno. Mantenha as fontes e destaque os alertas oficiais quando houver.
+Cada aba tem, na seção **Clima e preparo**, o componente `.wx` (Anexo A ou equivalente compacto C): fundo discreto, título com cidade e período, e um cartão compacto por dia da viagem com data, ícone quando disponível, condição em texto e temperaturas mínima e máxima. Use tipografia moderada e espaçamento curto. No celular, mantenha o painel centralizado e dentro das margens do guia. A partir de 900 px, use toda a largura disponível dentro do card de clima, alinhada às seções vizinhas, com até quatro cartões por linha. Preserve as margens do card e seu espaçamento interno. Mantenha as fontes e destaque os alertas oficiais quando houver.
 
 - **Datas:** um cartão para cada dia entre a ida e a volta, no fuso do destino. Para vários destinos, um `.wx` por cidade.
 - **Previsão meteorológica (`forecast`):** use somente os dias cobertos pela janela do provedor para o destino. Por dia, inclua a chance de chuva publicada, o período que ela cobre, a fonte e a data e hora da consulta. Se a fonte definir o evento como chuva ou não chuva para o mesmo período, mostre também seu complemento (100% menos a chance publicada). Se a probabilidade faltar, escreva **Chance de chuva indisponível**. Nunca trate dado ausente como 0%.
@@ -502,7 +502,7 @@ html[data-theme=light] body{background:radial-gradient(60rem 40rem at 10% -10%,#
 @media screen and (min-width:900px){
   .toolbar,.hero,main,.project-footer{width:100%;max-width:none;margin-inline:0}
   .toolbar,.hero,.project-footer{border-radius:0}
-  main{--guide-inset:clamp(1rem,1.8vw,2rem);padding-inline:var(--guide-inset)}
+  main{padding-inline:clamp(1rem,1.8vw,2rem)}
   .toolbar{padding-inline:clamp(1rem,1.8vw,2rem);margin-top:0}
 }
 :is(#opcoes,#tabs) {
@@ -680,17 +680,7 @@ html[data-theme=dark] #bottom-nav {
 }
 .trip .wx{margin-inline:auto}
 @media screen and (min-width:900px){
-  .trip{--trip-inset:clamp(14px,2.5vw,24px);--trip-edge:1px;padding-inline:var(--trip-inset);border-inline-width:var(--trip-edge)}
-  .trip.recommended{--trip-edge:2px}
-  .trip-weather>.card{--weather-card-inset:20px;--weather-card-edge:1px;padding-inline:var(--weather-card-inset);border-inline-width:var(--weather-card-edge)}
-  .trip .trip-weather .wx{
-    --weather-bleed:calc(var(--guide-inset) + var(--trip-inset) + var(--trip-edge) + var(--weather-card-inset,0px) + var(--weather-card-edge,0px));
-    width:auto;
-    max-width:none;
-    margin-inline:calc(-1 * var(--weather-bleed));
-    border-radius:0;
-    padding-inline:clamp(.85rem,1.65vw,1.75rem);
-  }
+  .trip .trip-weather .wx{width:100%;max-width:none;padding-inline:clamp(.85rem,1.65vw,1.75rem)}
   .trip-weather .wx-days{column-gap:.65rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,calc((100% - 1.95rem) / 4)),1fr))}
 }
 .calendar-picker{width:fit-content;max-width:100%;margin:.6rem 0 0}
@@ -999,7 +989,7 @@ html[data-theme=dark]{--control-glass:#203b40dc;--control-highlight:#ffffff26}
 @media screen and (min-width:900px){
   body{width:100%;max-width:none;margin:0;padding:0}
   header,.tools,.project-footer{width:100%;margin-inline:0;border-radius:0}
-  main{--guide-inset:clamp(1rem,1.8vw,2rem);padding-inline:var(--guide-inset)}
+  main{padding-inline:clamp(1rem,1.8vw,2rem)}
   .tools{padding-inline:clamp(1rem,1.8vw,2rem)}
 }
 .tabs{display:grid}
@@ -1084,15 +1074,7 @@ html[data-theme=dark]{--control-glass:#203b40dc;--control-highlight:#ffffff26}
 }
 .trip .wx{margin-inline:auto}
 @media screen and (min-width:900px){
-  .trip{--trip-inset:clamp(12px,2vw,20px);--trip-edge:1px;padding-inline:var(--trip-inset);border-inline-width:var(--trip-edge)}
-  .trip .trip-weather .wx{
-    --weather-bleed:calc(var(--guide-inset) + var(--trip-inset) + var(--trip-edge) + var(--weather-card-inset,0px) + var(--weather-card-edge,0px));
-    width:auto;
-    max-width:none;
-    margin-inline:calc(-1 * var(--weather-bleed));
-    border-radius:0;
-    padding-inline:clamp(.85rem,1.65vw,1.75rem);
-  }
+  .trip .trip-weather .wx{width:100%;max-width:none;padding-inline:clamp(.85rem,1.65vw,1.75rem)}
   .trip-weather .wx-days{column-gap:.65rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,calc((100% - 1.95rem) / 4)),1fr))}
 }
 .calendar-picker{width:fit-content;max-width:100%;margin:.6rem 0 0}

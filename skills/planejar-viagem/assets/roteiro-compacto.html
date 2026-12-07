@@ -25,7 +25,7 @@ html[data-theme=dark]{--control-glass:#203b40dc;--control-highlight:#ffffff26}
 @media screen and (min-width:900px){
   body{width:100%;max-width:none;margin:0;padding:0}
   header,.tools,.project-footer{width:100%;margin-inline:0;border-radius:0}
-  main{--guide-inset:clamp(1rem,1.8vw,2rem);padding-inline:var(--guide-inset)}
+  main{padding-inline:clamp(1rem,1.8vw,2rem)}
   .tools{padding-inline:clamp(1rem,1.8vw,2rem)}
 }
 .tabs{display:grid}
@@ -110,15 +110,7 @@ html[data-theme=dark]{--control-glass:#203b40dc;--control-highlight:#ffffff26}
 }
 .trip .wx{margin-inline:auto}
 @media screen and (min-width:900px){
-  .trip{--trip-inset:clamp(12px,2vw,20px);--trip-edge:1px;padding-inline:var(--trip-inset);border-inline-width:var(--trip-edge)}
-  .trip .trip-weather .wx{
-    --weather-bleed:calc(var(--guide-inset) + var(--trip-inset) + var(--trip-edge) + var(--weather-card-inset,0px) + var(--weather-card-edge,0px));
-    width:auto;
-    max-width:none;
-    margin-inline:calc(-1 * var(--weather-bleed));
-    border-radius:0;
-    padding-inline:clamp(.85rem,1.65vw,1.75rem);
-  }
+  .trip .trip-weather .wx{width:100%;max-width:none;padding-inline:clamp(.85rem,1.65vw,1.75rem)}
   .trip-weather .wx-days{column-gap:.65rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,calc((100% - 1.95rem) / 4)),1fr))}
 }
 .calendar-picker{width:fit-content;max-width:100%;margin:.6rem 0 0}

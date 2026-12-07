@@ -17,5 +17,6 @@
 
 - Teste briefing para três viajantes, com orçamento primeiro, destino em aberto e apenas trem e caminhada. Nenhum plano B deve incluir modos excluídos.
 - Teste com e sem teto. Se só houver duas opções viáveis, o guia deve ter duas abas de roteiro e duas de diagnóstico. Nenhuma opção elegível deve produzir selo de recomendação.
+- Teste hospedagens em bairros diferentes e um bate-volta sem pernoite. Confira se cada aba usa a base certa, mostra endereços públicos de hospitais ou prontos-socorros offline e sinaliza atendimento de urgência pendente de confirmação.
 - Teste sites de reserva bloqueados, conexão condicional, bilhete com taxas e datas fora da janela de previsão. Assegure rótulos de evidência, links de busca quando aplicáveis e totais sem dupla contagem.
 - Teste entrega sem ferramenta de arquivo. O agente deve retornar HTML Compacto completo quando a plataforma permitir.

@@ -175,7 +175,9 @@ As seis etapas são frentes de investigação, não limite de chamadas; podem se
 ## 9. SAFETY — segurança, bem-estar e serviços essenciais
 
 - Use fontes oficiais (prefeitura, Defesa Civil, saúde, meteorologia, trânsito, polícia, bombeiros, órgão ambiental, avisos consulares) cruzadas com fontes locais confiáveis. Não rotule bairros como seguros ou perigosos com base em estereótipo ou ausência de notícias; explicite o recorte e a data.
-- Cubra: golpes documentados, transporte autorizado, retorno noturno, serviços de saúde, farmácias e mercados próximos (nome, endereço, horário se confirmado, link no Maps), água, sol, repelente, balneabilidade e mar (por trecho e data, pelo órgão competente), trilhas (regras e guia), conectividade, pagamento e costumes.
+- Cubra: golpes documentados, transporte autorizado, retorno noturno, farmácias e mercados próximos (nome, endereço, horário se confirmado, link no Maps), água, sol, repelente, balneabilidade e mar (por trecho e data, pelo órgão competente), trilhas (regras e guia), conectividade, pagamento e costumes.
+- **Hospitais e prontos-socorros:** para cada roteiro viável, pesquise unidades próximas da hospedagem-base ou, em bate-volta, de uma referência pública no destino. Priorize opções por tempo de deslocamento a partir da base quando houver rota verificável. Se o roteiro passar por áreas afastadas, verifique o atendimento próximo aos trechos relevantes.
+- No cartão **Emergências e apoio** de cada aba, registre o nome e tipo da unidade, o endereço público completo, o horário do pronto-socorro se verificado, o link do mapa e a fonte com data da consulta. Mantenha o endereço em texto para leitura offline. Confirme o endereço e a existência de atendimento de urgência em fonte oficial da unidade ou da rede de saúde. Se o hospital não tiver pronto-socorro confirmado, indique a pendência. Se não conseguir verificar uma opção próxima, explique a lacuna.
 - Na aba, use cartões **Antes de sair · Durante o passeio · Alertas locais · Emergências e apoio · Plano B**, com nível informativo, atenção ou crítico em texto + cor + fonte + data. Sem alerta consultável, escreva "não foi possível confirmar", nunca "sem risco". Não diagnostique nem prescreva.
 
 ## 10. WEATHER — painel climático estilo app de previsão
@@ -282,7 +284,7 @@ Regras:
 | Outras experiências | Catálogo filtrável (`.experience[data-category][data-weather][data-price]`) |
 | Orçamento completo | Ledger, semáforo, total comparável, custo por dia, barra empilhada, simulador, **validade da cotação** |
 | Clima e preparo | **Painel `.wx` (seção 10)** + mala e preparo |
-| Segurança | Cartões da seção 9 |
+| Segurança | Cartões da seção 9, com hospitais e prontos-socorros próximos e endereços públicos no cartão **Emergências e apoio** |
 | Checklist | Tarefas reais (`data-save` único por aba), inclusive o **checklist de contratação** na ordem: o que reservar primeiro, o que conferir antes de pagar |
 | Como contratar | Links diretos verificados ou links de busca (seção 5.5), passos e pendências |
 | Fontes e créditos | Fontes com data/status, créditos de imagem, metodologia (data/hora/fuso, candidatos examinados, canais consultados ou bloqueados) e **Cobertura do guia** (`.coverage`): o que está completo, rebaixado ou pendente |
@@ -307,7 +309,7 @@ Regras:
 
 **Gate de integridade (corrigir antes de declarar concluído):** HTML fechado, quatro painéis reais ou diagnósticos, IDs únicos, referências internas válidas, sem placeholders, sem links executáveis/privados, sem dados inventados, totais e categorias reconciliados. Calcule em centavos com ferramenta quando disponível; confronte ledger, comparativo, aba, barra e simulador. Se um preço decisivo não puder ser verificado, use subtotal conhecido e total pendente ou faixa fundamentada, nunca zero inventado. Não marque como pronto para comprar. Se a versão Premium falhar, use C e revalide. Falha irrecuperável: entregue a melhor versão íntegra possível e explique o que não foi concluído, sem alegar aprovação.
 
-**Gate de cobertura (lacunas não bloqueiam arquivo):** verifique todos os módulos, todas as datas, ocupação, transporte aceito inclusive plano B, preços e condições, clima (previsão versus histórico), segurança com fontes, fotos por hospedagem, Google/OSM, experiências, rotas de retorno, fornecedores e fontes. Faça nova rodada para lacunas materiais resolvíveis. Rotule as restantes e informe cobertura. Nunca invente teste.
+**Gate de cobertura (lacunas não bloqueiam arquivo):** verifique todos os módulos, todas as datas, ocupação, transporte aceito inclusive plano B, preços e condições, clima (previsão versus histórico), segurança com fontes, hospitais e prontos-socorros próximos com endereço ou lacuna explícita, fotos por hospedagem, Google/OSM, experiências, rotas de retorno, fornecedores e fontes. Faça nova rodada para lacunas materiais resolvíveis. Rotule as restantes e informe cobertura. Nunca invente teste.
 
 **Testes do artefato:** quando houver navegador, teste 280/390/768/1280/1920 px, teclado, abas, tema, CTA e galeria (inclusive abertura da aba correta), impressão, sem JS, rede desligada, links e simulador. Quando não houver, faça inspeção estática e declare testes não executados. Confirme arquivo existente, tamanho, codificação UTF-8 e final `</html>` antes de anunciar download. Preserve links externos em nova aba. Não confunda validação sintática com validação de conteúdo ou disponibilidade real.
 

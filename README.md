@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/assets/planeja-trip-banner.webp" alt="Planeja Trip, com mochila, mapa, bússola e um trem no litoral" width="100%">
+<img src="docs/assets/planeja-trip-banner.webp" alt="Planeja Trip, com mochila, mapa, bússola, trem no litoral e avião no céu" width="100%">
 
 # Planeja Trip
 

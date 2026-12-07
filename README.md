@@ -4,7 +4,7 @@
 
 # Planeja Trip
 
-**Do primeiro trecho ao último retorno, em um guia HTML que abre offline.**
+**Uma conversa para planejar, um guia para levar e memórias boas para voltar pra casa.**
 
 [English](README.en.md) · [Instalação](#instalação) · [Documentação](#documentação)
 

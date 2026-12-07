@@ -328,6 +328,8 @@ Regras:
 
 **Gate de cobertura (lacunas não bloqueiam arquivo):** verifique todos os módulos, todas as datas, ocupação, transporte aceito inclusive plano B, preços e condições, clima (previsão versus histórico), segurança com fontes, hospitais e prontos-socorros próximos com endereço ou lacuna explícita, fotos por hospedagem, Google/OSM, experiências, rotas de retorno, fornecedores e fontes. Faça nova rodada para lacunas materiais resolvíveis. Rotule as restantes e informe cobertura. Nunca invente teste.
 
+**Comentário HTML de pendências:** se algo pedido ou previsto no guia não puder ser feito, acrescente um único comentário `<!-- Pendências do guia: … -->` antes de `</body>`. Registre cada lacuna em uma linha com a aba ou seção afetada, o que ficou incompleto, o motivo concreto e a alternativa usada, quando houver. Inclua limitações de pesquisa, componentes omitidos, dados não verificados e testes que não puderam rodar. Use texto simples, mantenha dados pessoais e credenciais fora do comentário e evite a sequência de dois hífens dentro dele. Quando a pendência afetar uma decisão do viajante, sinalize-a também no conteúdo visível.
+
 **Testes do artefato:** quando houver navegador, teste 280/390/768/1280/1920 px, teclado, abas, tema, CTA e galeria (inclusive abertura da aba correta), impressão, sem JS, rede desligada, links e simulador. Quando não houver, faça inspeção estática e declare testes não executados. Confirme arquivo existente, tamanho, codificação UTF-8 e final `</html>` antes de anunciar download. Preserve links externos em nova aba. Não confunda validação sintática com validação de conteúdo ou disponibilidade real.
 
 ## 17. DELIVERY — entrega universal explícita

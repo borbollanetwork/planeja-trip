@@ -19,6 +19,7 @@
 ## Comportamento da skill
 
 - Teste briefing para três viajantes, com orçamento primeiro, destino em aberto e apenas trem e caminhada. Nenhum plano B deve incluir modos excluídos.
+- Teste a auditoria com um marcador malformado (`{{NOME_1}`), um atributo com marcador (`href="{{LINK_ROTA_MAPS_1}"`) e um painel só com cabeçalhos. Os três devem bloquear a entrega.
 - Teste com e sem teto. Se só houver duas opções viáveis, o guia deve ter duas abas de roteiro e duas de diagnóstico. Nenhuma opção elegível deve produzir selo de recomendação.
 - Teste hospedagens em bairros diferentes e um bate-volta sem pernoite. Confira se cada aba usa a base certa, mostra endereços públicos de hospitais ou prontos-socorros offline e sinaliza atendimento de urgência pendente de confirmação.
 - Teste uma trilha com restrição de acesso e duas opções para comer com preços distintos. Confira a condição de acesso e as fontes da recomendação e do custo, com apenas as refeições escolhidas no total.

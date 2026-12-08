@@ -33,7 +33,7 @@ Exemplo de briefing: “Planeje um bate-volta para três pessoas, saindo de uma 
 
 > **Agente recomendado:** para a melhor experiência com o Planeja Trip, use o **Gemini**. O **Claude** é a alternativa recomendada.
 
-1. [Abra o TripMobile.md](blob:https://github.com/0fd0ac10-dc86-49c0-b2b3-b29316e3f540) no celular e salve o arquivo. Você também pode usar o botão de download na [página do arquivo]
+1. [Abra o TripMobile.md](https://github.com/borbollanetwork/planeja-trip/raw/refs/heads/main/Mobile/TripMobile.md) no celular e salve o arquivo. Você também pode usar o botão de download na [página do arquivo](Mobile/TripMobile.md).
 2. Em uma nova conversa no app ou site do Gemini ou Claude, anexe o Markdown. Se o envio de arquivo estiver indisponível, copie e cole o conteúdo integral.
 3. Peça para usar o arquivo para planejar sua viagem. Responda ao briefing ou informe de uma vez o orçamento, a origem, o destino, as datas e as preferências.
 4. Abra o guia HTML entregue no navegador do celular. Se o agente devolver o código, salve-o em um editor de texto no celular com a extensão `.html` e abra o arquivo.

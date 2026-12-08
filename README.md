@@ -27,7 +27,9 @@ Clone este repositório e copie a pasta inteira `skills/planejar-viagem` para o 
 
 Para usar sem instalação, [salve o TripMobile.md](https://github.com/borbollanetwork/planeja-trip/raw/refs/heads/main/Mobile/TripMobile.md) e envie o Markdown autossuficiente v4.1 ao agente. Ele inclui os templates Premium e Compacto e adapta a entrega aos recursos disponíveis.
 
-Exemplo de briefing: “Planeje um bate-volta para três pessoas, saindo de uma estação pública, só de trem e a pé, com teto de R$ 600 para o grupo.”
+Exemplo de briefing
+
+Quero planejar uma viagem de fim de semana pra dois adultos. A gente sai da cidade de São Paulo na sexta, 18/12, e volta no domingo, 20/12. Pode ser em qualquer lugar do litoral paulista. Temos até R$ 1.600,00 no total e ainda não reservamos nada. Queremos ir e voltar de ônibus rodoviário, saindo de São Paulo até as 7h na sexta. Por lá, vamos de Uber ou a pé. Pra hospedagem, queremos um quarto com cama de casal e café da manhã incluso. O mais importante é ficar perto da praia, do comércio e das atrações pra fazer a maior parte das coisas a pé.
 
 ## Planeje pelo celular
 

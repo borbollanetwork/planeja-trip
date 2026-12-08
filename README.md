@@ -25,7 +25,7 @@ Você pode abrir o guia salvo e ver o texto e as fotos que vieram no arquivo mes
 
 Comece pelo **Gemini**. Se preferir, use o **Claude**. Dá pra fazer tudo pelo celular com o arquivo TripMobile.md, que reúne as instruções e os dois modelos do guia.
 
-1. [Abra o TripMobile.md](https://github.com/borbollanetwork/planeja-trip/raw/refs/heads/main/Mobile/TripMobile.md) e salve o arquivo. Você também pode usar o botão de download na [página do arquivo](Mobile/TripMobile.md).
+1. [Abra o TripMobile.md](https://github.com/borbollanetwork/planeja-trip/raw/refs/heads/main/mobile/TripMobile.md) e salve o arquivo. Você também pode usar o botão de download na [página do arquivo](mobile/TripMobile.md).
 2. Abra uma conversa nova no app ou no site do Gemini ou do Claude. Anexe o arquivo TripMobile.md. Se o app não aceitar o anexo, copie todo o texto do arquivo e cole na conversa.
 3. Peça pra IA usar o arquivo para planejar sua viagem. Você pode mandar uma mensagem como a do exemplo abaixo.
 4. Quando receber o guia, abra o arquivo no navegador. Se a IA mandar o código em vez do arquivo, copie o código inteiro, salve em um editor de texto com um nome que termine em `.html` e abra no navegador.
@@ -38,7 +38,7 @@ Quero planejar uma viagem de fim de semana pra dois adultos. A gente sai da cida
 
 Se você já usa uma IA que aceita instruções salvas (chamadas de *skills*), baixe o projeto e copie a pasta inteira `skills/planejar-viagem` para o local onde sua ferramenta guarda essas instruções. No Codex, você pode usar `~/.agents/skills/`. Deixe as pastas `assets/` e `references/` junto do arquivo `SKILL.md`.
 
-Para usar no computador sem instalar a skill, [salve o TripMobile.md](https://github.com/borbollanetwork/planeja-trip/raw/refs/heads/main/Mobile/TripMobile.md) e siga os mesmos passos da seção de celular.
+Para usar no computador sem instalar a skill, [salve o TripMobile.md](https://github.com/borbollanetwork/planeja-trip/raw/refs/heads/main/mobile/TripMobile.md) e siga os mesmos passos da seção de celular.
 
 ## Documentação
 

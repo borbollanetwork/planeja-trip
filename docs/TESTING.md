@@ -2,7 +2,7 @@
 
 ## Pacote
 
-- Confira se [Mobile/TripMobile.md](../Mobile/TripMobile.md) é idêntico ao ALL-IN-ONE em `skills/planejar-viagem/references/`.
+- Confira se [mobile/TripMobile.md](../mobile/TripMobile.md) é idêntico ao ALL-IN-ONE em `skills/planejar-viagem/references/`.
 - Valide o frontmatter de `SKILL.md`, os links relativos e a correspondência dos arquivos em `assets/` com os Anexos A e C do ALL-IN-ONE.
 - Revise o diff para confirmar a ausência de dados pessoais, URLs privadas, credenciais, fotos de terceiros e guias preenchidos.
 

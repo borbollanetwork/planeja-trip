@@ -33,7 +33,7 @@
 - Teste uma trilha com restrição de acesso e duas opções para comer com preços distintos. Confira a condição de acesso e as fontes da recomendação e do custo, com apenas as refeições escolhidas no total.
 - Teste sites de reserva bloqueados, conexão condicional, bilhete com taxas e datas fora da janela de previsão. Assegure rótulos de evidência, links de busca quando aplicáveis e totais sem dupla contagem.
 - Simule uma fonte inacessível e uma imagem omitida. Confira um único comentário HTML antes de `</body>`, com seção, lacuna e motivo de cada item. As pendências que afetam o roteiro também devem aparecer no conteúdo visível.
-- Teste entrega sem ferramenta de arquivo ou com limite de resposta. Valide se o agente usa o Compacto e preserva os quatro painéis legíveis sem JavaScript, o banner offline e os créditos. Quando faltar pesquisa, confira se o guia indica pendências na seção correspondente.
+- Teste entrega no celular e em agente sem ferramenta de arquivo. O agente deve priorizar o Premium quando o HTML completo couber no chat ou em artefato exportável. Simule um limite que inviabilize o Premium mesmo com a redução de mídia opcional. Confira se o Compacto preserva os quatro painéis legíveis sem JavaScript, o banner offline e os créditos, e se o comentário HTML registra o motivo da contingência. Quando faltar pesquisa, confira se o guia indica pendências na seção correspondente.
 
 ## Pesquisa local complementar
 

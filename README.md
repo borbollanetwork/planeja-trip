@@ -1,6 +1,6 @@
 <div align="center">
-
-# <img src="docs/assets/planeja-trip-banner-animado.gif" alt="Planeja Trip. Avião sobrevoando a costa, ondas quebrando na praia e trem no viaduto." width="100%">
+# 
+<img src="docs/assets/planeja-trip-banner-animado.gif" alt="Planeja Trip. Avião sobrevoando a costa, ondas quebrando na praia e trem no viaduto." width="100%">
 
 **Uma conversa para planejar, um guia para levar e boas memórias na volta para casa.**
 
